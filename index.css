@@ -573,22 +573,6 @@ ul {
 }
 
 /* Specific icon colors - always maintain brand colors */
-.skill-icon .devicon-csharp-plain {
-    color: #239120;
-}
-
-.skill-icon .devicon-dot-net-plain {
-    color: #512bd4;
-}
-
-.skill-icon .devicon-postgresql-plain {
-    color: #336791;
-}
-
-.skill-icon .devicon-mysql-plain {
-    color: #4479a1;
-}
-
 .skill-icon .fa-microsoft {
     color: #00a4ef;
 }
