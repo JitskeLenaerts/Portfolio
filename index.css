@@ -568,7 +568,13 @@ ul {
     transition: all 0.3s ease;
 }
 
-.skill-icon:hover i {
+.skill-icon img {
+    transition: all 0.3s ease;
+    filter: none;
+}
+
+.skill-icon:hover i,
+.skill-icon:hover img {
     transform: scale(1.1);
 }
 
@@ -651,6 +657,23 @@ ul {
 
 .skill-icon .fa-database {
     color: #336791;
+}
+
+/* Generic code icons with specific colors for different technologies */
+.skill-icon[title="C#"] .fa-code {
+    color: #239120;
+}
+
+.skill-icon[title="PHP"] .fa-code {
+    color: #777bb4;
+}
+
+.skill-icon[title=".NET Framework"] .fa-code {
+    color: #512bd4;
+}
+
+.skill-icon[title="Vue.js Framework"] .fa-code {
+    color: #4fc08d;
 }
 
 .skill-icon .fa-palette {
