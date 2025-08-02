@@ -556,10 +556,6 @@ ul {
     max-width: 1000px;
     margin: 0 auto;
     padding: 2rem 0;
-    /* Fallback for environments where grid is not supported */
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
 }
 .skills-unified-grid .skill-item {
     min-width: 120px;
