@@ -272,7 +272,7 @@ ul {
 
 @media (min-width: 1280px) {
     #typing-effect {
-        font-size: 76.8px; 
+        font-size: 76.8px;
     }
 }
 
@@ -317,6 +317,8 @@ ul {
     transform: scale(1.05);
     box-shadow: 0 0 20px rgba(0, 255, 191, 0.6), 0 0 40px rgba(0, 255, 191, 0.4);
 }
+
+
 
 /* =============================== */
 /*        MY STORY SECTION         */
@@ -545,6 +547,62 @@ ul {
     margin: 0 auto;
 }
 
+/* New unified skills grid */
+.skills-unified-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 2rem;
+    justify-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem 0;
+}
+
+.skill-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: transform 0.3s ease;
+    position: relative;
+}
+
+/* Only show pointer cursor on touch devices */
+@media (hover: none) and (pointer: coarse) {
+    .skill-item {
+        cursor: pointer;
+    }
+}
+
+.skill-item:hover {
+    transform: translateY(-5px);
+}
+
+.skill-name {
+    position: absolute;
+    bottom: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #f8f9fa;
+    letter-spacing: 0.5px;
+    background-color: rgba(0, 0, 0, 0.8);
+    padding: 0.25rem 0.75rem;
+    border-radius: 6px;
+    white-space: nowrap;
+    opacity: 0;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    pointer-events: none;
+    z-index: 10;
+}
+
+.skill-item:hover .skill-name,
+.skill-item.clicked .skill-name {
+    opacity: 1;
+    transform: translateX(-50%) translateY(-5px);
+}
+
 .skill-icon {
     width: 80px;
     height: 80px;
@@ -573,137 +631,6 @@ ul {
     filter: none;
 }
 
-.skill-icon:hover i,
-.skill-icon:hover img {
-    transform: scale(1.1);
-}
-
-/* Specific icon colors - always maintain brand colors */
-.skill-icon .fa-microsoft {
-    color: #00a4ef;
-}
-
-.skill-icon .fa-vuejs {
-    color: #4fc08d;
-}
-
-.skill-icon .fa-php {
-    color: #777bb4;
-}
-
-.skill-icon .fa-html5 {
-    color: #e34f26;
-}
-
-.skill-icon .fa-css3-alt {
-    color: #1572b6;
-}
-
-.skill-icon .fa-js-square {
-    color: #f7df1e;
-}
-
-.skill-icon .fa-python {
-    color: #3776ab;
-}
-
-.skill-icon .fa-java {
-    color: #007396;
-}
-
-.skill-icon .fa-react {
-    color: #61dafb;
-}
-
-.skill-icon .fa-node-js {
-    color: #339933;
-}
-
-.skill-icon .fa-angular {
-    color: #dd0031;
-}
-
-.skill-icon .fa-bootstrap {
-    color: #7952b3;
-}
-
-.skill-icon .fa-figma {
-    color: #f24e1e;
-}
-
-.skill-icon .fa-adobe {
-    color: #ff0000;
-}
-
-.skill-icon .fa-wordpress {
-    color: #21759b;
-}
-
-.skill-icon .fa-git-alt {
-    color: #f05032;
-}
-
-.skill-icon .fa-github {
-    color: #181717;
-}
-
-.skill-icon .fa-aws {
-    color: #ff9900;
-}
-
-.skill-icon .fa-npm {
-    color: #cb3837;
-}
-
-.skill-icon .fa-database {
-    color: #336791;
-}
-
-/* Generic code icons with specific colors for different technologies */
-.skill-icon[title="C#"] .fa-code {
-    color: #239120;
-}
-
-.skill-icon[title="PHP"] .fa-code {
-    color: #777bb4;
-}
-
-.skill-icon[title=".NET Framework"] .fa-code {
-    color: #512bd4;
-}
-
-.skill-icon[title="Vue.js Framework"] .fa-code {
-    color: #4fc08d;
-}
-
-.skill-icon .fa-palette {
-    color: #ff6b6b;
-}
-
-.skill-icon .fa-pen-nib {
-    color: #8b5a3c;
-}
-
-.skill-icon .fa-drafting-compass {
-    color: #4a4a4a;
-}
-
-.skill-icon .fa-paint-brush {
-    color: #e74c3c;
-}
-
-.skill-icon .fa-code {
-    color: #2c3e50;
-}
-
-.skill-icon .fa-terminal {
-    color: #000000;
-}
-
-.skill-icon .fa-tools {
-    color: #7f8c8d;
-}
-
 /* =============================== */
 /*           CV SECTION            */
 /* =============================== */
@@ -713,43 +640,65 @@ ul {
     height: 700px;
     border: none;
     border-radius: 12px;
-    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
     background: #fff;
 }
 
 /* CV Download button styling */
-/* 
+
 .btn-accent:hover,
 .btn-accent:focus {
-  background-color: #00ffbf;
-  color: #222;
-  box-shadow: 0 0 0 3px #00ffbf33;
+    background-color: #00ffbf;
+    color: #222;
+    box-shadow: 0 0 0 3px #00ffbf33;
 }
 
 .btn-accent .bi-download {
-  transition: color 0.2s, transform 0.2s;
+    transition: color 0.2s, transform 0.2s;
 }
 
 .btn-accent:hover .bi-download {
-  color: #222;
-  transform: scale(1.2) rotate(-15deg);
+    color: #222;
+    transform: scale(1.2) rotate(-15deg);
 }
 
 .btn-accent span {
-  font-weight: 600;
-  letter-spacing: 0.5px;
-  transition: color 0.2s;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: color 0.2s;
 }
 
 .btn-accent:hover span {
-  color: #222;
-} */
+    color: #222;
+}
 
 /* =============================== */
 /*        CONTACT SECTION          */
 /* =============================== */
 
 /* Contact section uses default styling from global styles */
+
+/* Contact buttons container */
+.contact-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Stack buttons vertically on mobile */
+@media (max-width: 575.98px) {
+    .contact-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .contact-buttons .btn {
+        width: 100%;
+        max-width: 250px;
+    }
+}
 
 /* =============================== */
 /*       RESPONSIVE DESIGN         */
@@ -788,22 +737,22 @@ ul {
     .skill-category {
         margin-bottom: 2rem;
     }
-    
+
     .skill-category-title {
         font-size: 1.3rem;
         margin-bottom: 1.5rem;
     }
-    
+
     .skills-grid {
         gap: 1.25rem;
         max-width: 280px;
     }
-    
+
     .skill-icon {
         width: 70px;
         height: 70px;
     }
-    
+
     .skill-icon i {
         font-size: 2.25rem;
     }
@@ -887,22 +836,22 @@ ul {
     .skill-category {
         margin-bottom: 1.5rem;
     }
-    
+
     .skill-category-title {
         font-size: 1.2rem;
         margin-bottom: 1.25rem;
     }
-    
+
     .skills-grid {
         gap: 1rem;
         max-width: 250px;
     }
-    
+
     .skill-icon {
         width: 60px;
         height: 60px;
     }
-    
+
     .skill-icon i {
         font-size: 2rem;
     }
@@ -915,6 +864,7 @@ ul {
 
 /* Extra small devices (portrait phones, less than 576px) */
 @media (max-width: 575.98px) {
+
     /* Career Timeline responsive */
     .timeline-item {
         padding-left: 45px;
@@ -953,4 +903,3 @@ ul {
         font-size: 0.85rem;
     }
 }
-
