@@ -26,4 +26,6 @@ window.onload = function () {
   }
 
   initiateTypingEffect();
+
 };
+
