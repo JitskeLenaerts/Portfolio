@@ -676,7 +676,6 @@ ul {
 /* =============================== */
 
 #contact {
-    background-color: #e7e7e7;
     color: #333;
 }
 
@@ -703,6 +702,11 @@ ul {
     justify-content: center;
     gap: 1.5rem;
     margin-bottom: 1rem;
+}
+
+/* Contact button styling */
+.contact-btn {
+    min-width: 180px;
 }
 
 /* Stack buttons vertically on mobile */
