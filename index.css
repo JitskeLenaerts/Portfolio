@@ -503,6 +503,7 @@ ul {
 /*        SKILLS SECTION           */
 /* =============================== */
 
+/* Skills Section Container */
 #skills {
     background-color: #2c2c2c;
     color: #f8f9fa;
@@ -512,14 +513,12 @@ ul {
     color: #f8f9fa;
 }
 
-#skills .section-title::before {
-    background-color: #00ffbf;
-}
-
+#skills .section-title::before,
 #skills .section-title::after {
     background-color: #00ffbf;
 }
 
+/* Skills Category Styling */
 .skill-category {
     text-align: center;
     margin-bottom: 3rem;
@@ -538,141 +537,165 @@ ul {
     text-decoration-thickness: 2px;
 }
 
-/* New unified skills grid */
-.skills-unified-grid {
+/* Professional Skills Grid Layout */
+.skills-category-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 2rem;
     justify-items: center;
-    max-width: 1000px;
+    max-width: 1200px;
     margin: 0 auto;
-    padding: 2rem 0;
+    padding: 1rem 0;
 }
 
-.skill-item {
+/* Individual Skill Item */
+.skill-item-professional {
     display: flex;
-    flex-direction: column;
     align-items: center;
-    text-align: center;
-    transition: transform 0.3s ease;
-    position: relative;
+    background-color: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    padding: 1.5rem;
+    width: 100%;
+    max-width: 350px;
+    border: 1px solid rgba(0, 255, 191, 0.2);
 }
 
-/* Only show pointer cursor on touch devices */
-@media (hover: none) and (pointer: coarse) {
-    .skill-item {
-        cursor: pointer;
-    }
-}
-
-.skill-item:hover {
-    transform: translateY(-5px);
-}
-
-.skill-name {
-    position: absolute;
-    bottom: -30px;
-    left: 50%;
-    transform: translateX(-50%);
-    font-size: 0.9rem;
-    font-weight: 500;
-    color: #f8f9fa;
-    letter-spacing: 0.5px;
-    background-color: rgba(0, 0, 0, 0.8);
-    padding: 0.25rem 0.75rem;
-    border-radius: 6px;
-    white-space: nowrap;
-    opacity: 0;
-    transition: opacity 0.3s ease, transform 0.3s ease;
-    pointer-events: none;
-    z-index: 10;
-}
-
-.skill-item:hover .skill-name,
-.skill-item.clicked .skill-name {
-    opacity: 1;
-    transform: translateX(-50%) translateY(-5px);
-}
-
-.skill-item.clicked .skill-name {
-    background-color: rgba(0, 255, 191, 0.9);
-    color: #000;
-}
-
-.skill-icon {
-    width: 80px;
-    height: 80px;
+/* Skill Icon Container */
+.skill-icon-pro {
+    width: 60px;
+    height: 60px;
     background-color: #f8f9fa;
-    border-radius: 50%;
+    border-radius: 12px;
     display: flex;
     align-items: center;
     justify-content: center;
-    transition: all 0.3s ease;
-    cursor: pointer;
+    margin-right: 1.5rem;
+    flex-shrink: 0;
+}
+
+.skill-icon-pro img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+/* Skill Information */
+.skill-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.skill-name-pro {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #f8f9fa;
+    display: block;
+    margin-bottom: 0.5rem;
+    letter-spacing: 0.5px;
+}
+
+/* Progress Bar Styling */
+.skill-level {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.skill-bar {
+    flex: 1;
+    height: 8px;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+    overflow: hidden;
     position: relative;
 }
 
-.skill-icon:hover {
-    transform: scale(1.1);
-    box-shadow: 0 0 20px rgba(0, 255, 191, 0.4);
+.skill-progress {
+    height: 100%;
+    background: linear-gradient(90deg, #00ffbf 0%, #00d4aa 100%);
+    border-radius: 4px;
+    position: relative;
 }
 
-.skill-icon i {
-    font-size: 2.5rem;
-    transition: all 0.3s ease;
+.skill-percentage {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #00ffbf;
+    white-space: nowrap;
+    min-width: 80px;
+    text-align: right;
 }
 
-.skill-icon img {
-    transition: all 0.3s ease;
-    filter: none;
-}
+/* Progress Bar Width Classes */
+.skill-progress-75 { width: 75%; }
+.skill-progress-85 { width: 85%; }
+.skill-progress-60 { width: 60%; }
+.skill-progress-55 { width: 55%; }
+.skill-progress-50 { width: 50%; }
+.skill-progress-70 { width: 70%; }
+.skill-progress-35 { width: 35%; }
+.skill-progress-45 { width: 45%; }
+.skill-progress-25 { width: 25%; }
+.skill-progress-28 { width: 28%; }
 
-/* =============================== */
-/*           CV SECTION            */
-/* =============================== */
-
-.cv-pdf-viewer {
-    width: 100%;
-    height: 700px;
-    border: none;
+/* Skills Note Section */
+.skills-note {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background-color: rgba(0, 255, 191, 0.05);
     border-radius: 12px;
-    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
-    background: #fff;
+    border: 1px solid rgba(0, 255, 191, 0.2);
 }
 
-/* CV Download button styling */
-
-.btn-accent:hover,
-.btn-accent:focus {
-    background-color: #00ffbf;
-    color: #222;
-    box-shadow: 0 0 0 3px #00ffbf33;
+.skills-note p {
+    margin-bottom: 0;
+    font-size: 1rem;
+    line-height: 1.6;
 }
 
-.btn-accent .bi-download {
-    transition: color 0.2s, transform 0.2s;
+/* Light Background Adjustments */
+#skills.bg-light .skill-item-professional {
+    background-color: rgba(0, 0, 0, 0.03);
+    border-color: rgba(0, 255, 191, 0.3);
 }
 
-.btn-accent:hover .bi-download {
-    color: #222;
-    transform: scale(1.2) rotate(-15deg);
+#skills.bg-light .skill-name-pro {
+    color: #333;
 }
 
-.btn-accent span {
-    font-weight: 600;
-    letter-spacing: 0.5px;
-    transition: color 0.2s;
+#skills.bg-light .skill-bar {
+    background-color: rgba(0, 0, 0, 0.1);
 }
 
-.btn-accent:hover span {
-    color: #222;
+#skills.bg-light .skills-note {
+    background-color: rgba(0, 255, 191, 0.08);
 }
 
 /* =============================== */
 /*        CONTACT SECTION          */
 /* =============================== */
 
-/* Contact section uses default styling from global styles */
+#contact {
+    background-color: #e7e7e7;
+    color: #333;
+}
+
+#contact .section-title {
+    color: #333;
+}
+
+#contact .section-title::before,
+#contact .section-title::after {
+    background-color: #00ffbf;
+}
+
+#contact .lead {
+    color: #444;
+}
+
+#contact .text-muted {
+    color: #666 !important;
+}
 
 /* Contact buttons container */
 .contact-buttons {
@@ -739,18 +762,13 @@ ul {
         margin-bottom: 1.5rem;
     }
 
-    .skills-grid {
-        gap: 1.25rem;
-        max-width: 280px;
+    .skills-category-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
     }
 
-    .skill-icon {
-        width: 70px;
-        height: 70px;
-    }
-
-    .skill-icon i {
-        font-size: 2.25rem;
+    .skill-item-professional {
+        max-width: 100%;
     }
 }
 
@@ -838,18 +856,25 @@ ul {
         margin-bottom: 1.25rem;
     }
 
-    .skills-grid {
+    .skills-category-grid {
+        grid-template-columns: 1fr;
         gap: 1rem;
-        max-width: 250px;
     }
 
-    .skill-icon {
-        width: 60px;
-        height: 60px;
+    .skill-item-professional {
+        max-width: 100%;
+        padding: 1rem;
     }
 
-    .skill-icon i {
-        font-size: 2rem;
+    .skill-icon-pro {
+        width: 50px;
+        height: 50px;
+        margin-right: 1rem;
+    }
+
+    .skill-icon-pro img {
+        width: 30px;
+        height: 30px;
     }
 
     /* CV responsive */
@@ -897,5 +922,76 @@ ul {
 
     .career-description {
         font-size: 0.85rem;
+    }
+}
+
+/* =============================== */
+/*    RESPONSIVE DESIGN UPDATES    */
+/* =============================== */
+
+/* Skills Section Responsive Design */
+@media (max-width: 991.98px) {
+    .skills-category-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        max-width: 500px;
+    }
+    
+    .skill-item-professional {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .skills-category-grid {
+        gap: 1rem;
+    }
+    
+    .skill-item-professional {
+        padding: 1.25rem;
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .skill-icon-pro {
+        margin-right: 0;
+        margin-bottom: 1rem;
+    }
+    
+    .skill-info {
+        width: 100%;
+    }
+    
+    .skill-level {
+        justify-content: center;
+    }
+    
+    .skill-percentage {
+        min-width: 70px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .skill-item-professional {
+        padding: 1rem;
+    }
+    
+    .skill-icon-pro {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .skill-icon-pro img {
+        width: 30px;
+        height: 30px;
+    }
+    
+    .skill-name-pro {
+        font-size: 1rem;
+    }
+    
+    .skill-percentage {
+        font-size: 0.8rem;
+        min-width: 60px;
     }
 }
