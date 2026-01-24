@@ -34,7 +34,7 @@ document.addEventListener("DOMContentLoaded", function () {
   // =======================================================
 
   function calculateAge() {
-    const birthDate = new Date(2003, 10, 21); 
+    const birthDate = new Date(2003, 10, 21);
     const today = new Date();
     let age = today.getFullYear() - birthDate.getFullYear();
     const monthDiff = today.getMonth() - birthDate.getMonth();
@@ -86,7 +86,7 @@ document.addEventListener("DOMContentLoaded", function () {
         if (this.getAttribute("href").length > 1) {
           e.preventDefault();
           const targetElement = document.querySelector(
-            this.getAttribute("href")
+            this.getAttribute("href"),
           );
           if (targetElement) {
             targetElement.scrollIntoView({
@@ -144,13 +144,158 @@ document.addEventListener("DOMContentLoaded", function () {
 
       // Hide all skill tooltips on document click/touch if not on a skill-item
       function hideAllSkillTooltipsOnDoc(e) {
-        if (e.target.closest && e.target.closest('.skill-item')) return;
+        if (e.target.closest && e.target.closest(".skill-item")) return;
         hideAllSkillTooltips();
       }
-      document.addEventListener('click', hideAllSkillTooltipsOnDoc);
-      document.addEventListener('touchstart', hideAllSkillTooltipsOnDoc);
+      document.addEventListener("click", hideAllSkillTooltipsOnDoc);
+      document.addEventListener("touchstart", hideAllSkillTooltipsOnDoc);
     }
   }
+  // =======================================================
+  // DYNAMIC SKILLS RENDERING
+  // =======================================================
+
+  const skillsData = {
+    programming: [
+      {
+        name: "JavaScript",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg",
+        level: "Proficient",
+        progress: 75,
+      },
+      {
+        name: "HTML5",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg",
+        level: "Advanced",
+        progress: 85,
+      },
+      {
+        name: "CSS3",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg",
+        level: "Proficient",
+        progress: 75,
+      },
+      {
+        name: "C#",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg",
+        level: "Intermediate",
+        progress: 60,
+      },
+      {
+        name: "Python",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
+        level: "Intermediate",
+        progress: 55,
+      },
+      {
+        name: "PHP",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg",
+        level: "Intermediate",
+        progress: 50,
+      },
+      {
+        name: "Java",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg",
+        level: "Intermediate",
+        progress: 60,
+      },
+    ],
+    frameworks: [
+      {
+        name: "Bootstrap",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg",
+        level: "Proficient",
+        progress: 70,
+      },
+      {
+        name: "Vue.js",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg",
+        level: "Learning",
+        progress: 35,
+      },
+      {
+        name: "Angular",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg",
+        level: "Advanced",
+        progress: 70,
+      },
+      {
+        name: "Laravel",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg",
+        level: "Advanced",
+        progress: 50,
+      },
+      {
+        name: "Tailwind CSS",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg",
+        level: "Advanced",
+        progress: 50,
+      },
+      {
+        name: ".NET",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dot-net/dot-net-original.svg",
+        level: "Intermediate",
+        progress: 60,
+      },
+      {
+        name: "Git",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg",
+        level: "Intermediate",
+        progress: 60,
+      },
+    ],
+    database: [
+      {
+        name: "MySQL",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg",
+        level: "Intermediate",
+        progress: 55,
+      },
+      {
+        name: "Windows",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg",
+        level: "Advanced",
+        progress: 85,
+      },
+      {
+        name: "Linux",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg",
+        level: "Basic",
+        progress: 25,
+      },
+    ],
+  };
+
+  function createSkillItem(skill) {
+    return `
+      <div class="skill-item-professional">
+        <div class="skill-icon-pro">
+          <img src="${skill.icon}" alt="${skill.name}" />
+        </div>
+        <div class="skill-info">
+          <span class="skill-name-pro">${skill.name}</span>
+          <div class="skill-level">
+            <div class="skill-bar">
+              <div class="skill-progress skill-progress-${skill.progress}"></div>
+            </div>
+            <span class="skill-percentage">${skill.level}</span>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  function renderSkills(category, containerId) {
+    const container = document.getElementById(containerId);
+    if (container && skillsData[category]) {
+      container.innerHTML = skillsData[category].map(createSkillItem).join("");
+    }
+  }
+
+  renderSkills("programming", "skills-programming");
+  renderSkills("frameworks", "skills-frameworks");
+  renderSkills("database", "skills-database");
+
   initializeSkillTooltipTimeout();
   initializeSidebarNavTooltipTimeout();
   initiateTypingEffect();

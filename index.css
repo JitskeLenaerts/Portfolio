@@ -627,16 +627,45 @@ ul {
 }
 
 /* Progress Bar Width Classes */
-.skill-progress-75 { width: 75%; }
-.skill-progress-85 { width: 85%; }
-.skill-progress-60 { width: 60%; }
-.skill-progress-55 { width: 55%; }
-.skill-progress-50 { width: 50%; }
-.skill-progress-70 { width: 70%; }
-.skill-progress-35 { width: 35%; }
-.skill-progress-45 { width: 45%; }
-.skill-progress-25 { width: 25%; }
-.skill-progress-28 { width: 28%; }
+.skill-progress-75 {
+    width: 75%;
+}
+
+.skill-progress-85 {
+    width: 85%;
+}
+
+.skill-progress-60 {
+    width: 60%;
+}
+
+.skill-progress-55 {
+    width: 55%;
+}
+
+.skill-progress-50 {
+    width: 50%;
+}
+
+.skill-progress-70 {
+    width: 70%;
+}
+
+.skill-progress-35 {
+    width: 35%;
+}
+
+.skill-progress-45 {
+    width: 45%;
+}
+
+.skill-progress-25 {
+    width: 25%;
+}
+
+.skill-progress-28 {
+    width: 28%;
+}
 
 /* Skills Note Section */
 .skills-note {
@@ -940,7 +969,7 @@ ul {
         gap: 1.5rem;
         max-width: 500px;
     }
-    
+
     .skill-item-professional {
         max-width: 100%;
     }
@@ -950,26 +979,26 @@ ul {
     .skills-category-grid {
         gap: 1rem;
     }
-    
+
     .skill-item-professional {
         padding: 1.25rem;
         flex-direction: column;
         text-align: center;
     }
-    
+
     .skill-icon-pro {
         margin-right: 0;
         margin-bottom: 1rem;
     }
-    
+
     .skill-info {
         width: 100%;
     }
-    
+
     .skill-level {
         justify-content: center;
     }
-    
+
     .skill-percentage {
         min-width: 70px;
     }
@@ -979,21 +1008,21 @@ ul {
     .skill-item-professional {
         padding: 1rem;
     }
-    
+
     .skill-icon-pro {
         width: 50px;
         height: 50px;
     }
-    
+
     .skill-icon-pro img {
         width: 30px;
         height: 30px;
     }
-    
+
     .skill-name-pro {
         font-size: 1rem;
     }
-    
+
     .skill-percentage {
         font-size: 0.8rem;
         min-width: 60px;
