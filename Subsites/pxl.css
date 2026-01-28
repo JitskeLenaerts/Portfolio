@@ -46,7 +46,7 @@ body {
     margin-bottom: 2rem;
 }
 
-.text-accent:not(a) {
+.text-accent:not(a, p) {
     color: var(--pxl-dark) !important;
     font-weight: 700;
     text-transform: uppercase;
