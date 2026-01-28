@@ -268,12 +268,12 @@ document.addEventListener("DOMContentLoaded", function () {
 
   function createSkillItem(skill) {
     return `
-      <div class="skill-item-professional">
-        <div class="skill-icon-pro">
+      <div class="skill-item">
+        <div class="skill-icon">
           <img src="${skill.icon}" alt="${skill.name}" />
         </div>
         <div class="skill-info">
-          <span class="skill-name-pro">${skill.name}</span>
+          <span class="skill-name">${skill.name}</span>
           <div class="skill-level">
             <div class="skill-bar">
               <div class="skill-progress skill-progress-${skill.progress}"></div>

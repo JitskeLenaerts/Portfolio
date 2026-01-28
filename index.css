@@ -188,8 +188,28 @@ ul {
     transition: background-color 0.3s ease, color 0.3s ease;
 }
 
+.navbar-nav .nav-link img {
+    width: 10%;
+    text-decoration: none;
+}
+
+.navbar-nav .nav-link-pxl {
+    color: #f8f9fa !important;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    margin-left: 0.5rem;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
 .navbar-nav .nav-link:hover,
 .navbar-nav .nav-link.active {
+    background-color: rgba(0, 255, 191, 0.2) !important;
+    color: #00ffbf !important;
+}
+
+.navbar-nav .nav-link-pxl:hover,
+.navbar-nav .nav-link-pxl.active {
     background-color: rgba(0, 255, 191, 0.2) !important;
     color: #00ffbf !important;
 }
@@ -220,6 +240,19 @@ ul {
 
 .offcanvas-body .navbar-nav .nav-link:hover,
 .offcanvas-body .navbar-nav .nav-link.active {
+    background-color: rgba(0, 255, 191, 0.2) !important;
+    color: #00ffbf !important;
+    transform: translateX(5px);
+}
+
+.offcanvas-body .navbar-nav .nav-link-pxl {
+    padding: 0.8rem 1.5rem;
+    margin: 0.2rem 0;
+    font-size: 1.1rem;
+}
+
+.offcanvas-body .navbar-nav .nav-link-pxl:hover,
+.offcanvas-body .navbar-nav .nav-link-pxl.active {
     background-color: rgba(0, 255, 191, 0.2) !important;
     color: #00ffbf !important;
     transform: translateX(5px);
@@ -549,7 +582,7 @@ ul {
 }
 
 /* Individual Skill Item */
-.skill-item-professional {
+.skill-item {
     display: flex;
     align-items: center;
     background-color: rgba(255, 255, 255, 0.05);
@@ -561,7 +594,7 @@ ul {
 }
 
 /* Skill Icon Container */
-.skill-icon-pro {
+.skill-icon {
     width: 60px;
     height: 60px;
     background-color: #f8f9fa;
@@ -573,7 +606,7 @@ ul {
     flex-shrink: 0;
 }
 
-.skill-icon-pro img {
+.skill-icon img {
     width: 35px;
     height: 35px;
     object-fit: contain;
@@ -585,7 +618,7 @@ ul {
     min-width: 0;
 }
 
-.skill-name-pro {
+.skill-name {
     font-size: 1.1rem;
     font-weight: 600;
     color: #f8f9fa;
@@ -683,12 +716,12 @@ ul {
 }
 
 /* Light Background Adjustments */
-#skills.bg-light .skill-item-professional {
+#skills.bg-light .skill-item {
     background-color: rgba(0, 0, 0, 0.03);
     border-color: rgba(0, 255, 191, 0.3);
 }
 
-#skills.bg-light .skill-name-pro {
+#skills.bg-light .skill-name {
     color: #333;
 }
 
@@ -800,7 +833,7 @@ ul {
         gap: 1.5rem;
     }
 
-    .skill-item-professional {
+    .skill-item {
         max-width: 100%;
     }
 }
@@ -894,18 +927,18 @@ ul {
         gap: 1rem;
     }
 
-    .skill-item-professional {
+    .skill-item {
         max-width: 100%;
         padding: 1rem;
     }
 
-    .skill-icon-pro {
+    .skill-icon {
         width: 50px;
         height: 50px;
         margin-right: 1rem;
     }
 
-    .skill-icon-pro img {
+    .skill-icon img {
         width: 30px;
         height: 30px;
     }
@@ -970,7 +1003,7 @@ ul {
         max-width: 500px;
     }
 
-    .skill-item-professional {
+    .skill-item {
         max-width: 100%;
     }
 }
@@ -980,13 +1013,13 @@ ul {
         gap: 1rem;
     }
 
-    .skill-item-professional {
+    .skill-item {
         padding: 1.25rem;
         flex-direction: column;
         text-align: center;
     }
 
-    .skill-icon-pro {
+    .skill-icon {
         margin-right: 0;
         margin-bottom: 1rem;
     }
@@ -1005,21 +1038,21 @@ ul {
 }
 
 @media (max-width: 575.98px) {
-    .skill-item-professional {
+    .skill-item {
         padding: 1rem;
     }
 
-    .skill-icon-pro {
+    .skill-icon {
         width: 50px;
         height: 50px;
     }
 
-    .skill-icon-pro img {
+    .skill-icon img {
         width: 30px;
         height: 30px;
     }
 
-    .skill-name-pro {
+    .skill-name {
         font-size: 1rem;
     }
 
