@@ -4,322 +4,185 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Portfolio of Jitske Lenaerts</title>
-
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous" />
+    <title>Selectie Activiteiten | Jitske Lenaerts</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" />
     <link href="../index.css" rel="stylesheet" />
     <link href="./pxl.css" rel="stylesheet" />
 </head>
 
-<body>
-    <div class="d-none d-lg-flex vh-100 align-items-center position-fixed start-0 top-0 z-1" role="navigation">
-        <div class="p-2">
-            <div id="mainNav">
-                <ul class="list-unstyled rounded ms-2">
-                    <li>
-                        <a class="vlink rounded" href="#home">
-                            <i class="fa fa-home"></i> <span>Home</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a class="vlink rounded" href="#aboutMe">
-                            <i class="fa fa-user-circle"></i> <span>About me</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a class="vlink rounded" href="#myStory">
-                            <i class="fa fa-newspaper"></i> <span>My story</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a class="vlink rounded" href="#career">
-                            <i class="fa-solid fa-briefcase"></i> <span>Career</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a class="vlink rounded" href="#skills">
-                            <i class="fas fa-cogs"></i> <span>Skills</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a class="vlink rounded" href="#contact">
-                            <i class="fa fa-envelope"></i> <span>Contact</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a class="vlink rounded" href="Subsites/pxl.html">
-                            <img src="../Resources/pxl.png" alt="PXL Logo" class="career-logo rounded" />
-                        </a>
-                    </li>
-                </ul>
+<body class="bg-light">
+    <div id="nav-placeholder"></div>
+
+    <!-- Hero Banner -->
+    <section class="pxl-hero d-flex align-items-center justify-content-center mb-5">
+        <div class="pxl-overlay"></div>
+        <div class="container position-relative text-center">
+            <h1 class="display-4 fw-bold mb-2" style="color:var(--pxl-accent); text-shadow:0 2px 12px #2226;">Selectie
+                van Activiteiten</h1>
+        </div>
+    </section>
+
+    <main class="container pxl-content-wrapper py-4">
+        <div class="row justify-content-center">
+            <div class="col-lg-10 pxl-card p-4 p-md-5 mb-5">
+                <h2 class="text-accent mb-4 pb-2">Selectie van activiteiten</h2>
+
+                <div class="mb-5">
+                    <h3 class="h4 mb-3">Internationale week in Leuven</h3>
+                    <p><strong>Omschrijving</strong><br>
+                        Tijdens de Internationale BusIT-week in Leuven nam ik deel aan een project rond AI en
+                        data-analyse binnen de sportcontext, in samenwerking met voetbalclub OH Leuven. Het doel van
+                        deze week was om studenten op een realistische manier kennis te laten maken met de werkzaamheden
+                        van data-analisten in de sportwereld. Daarnaast werd duidelijk hoe data en AI kunnen bijdragen
+                        aan betere inzichten en beslissingen, bijvoorbeeld bij het analyseren van wedstrijden,
+                        spelersprestaties en tactische keuzes.
+                    </p>
+                    <p>De week bood een unieke combinatie van theorie en praktijk, doordat we zowel live een wedstrijd
+                        bijwoonden als met een complexe dataset aan de slag gingen. Mijn persoonlijke doelstellingen
+                        waren: het uitbreiden van mijn kennis over data-analyse en AI, leren werken met een realistische
+                        dataset, en mijn samenwerkings- en analytische vaardigheden verbeteren binnen een
+                        multidisciplinair team.</p>
+
+                    <div class="row g-4 my-4 text-center">
+                        <div class="col-md-6">
+                            <img src="../Resources/PXL/Afbeelding2.png" class="img-fluid rounded shadow-sm mb-2"
+                                alt="Affiche">
+                            <p class="text-muted small">Affiche internationale week</p>
+                        </div>
+                        <div class="col-md-6">
+                            <img src="../Resources/PXL/Afbeelding3.jpg" class="img-fluid rounded shadow-sm mb-2"
+                                alt="Wedstrijd">
+                            <p class="text-muted small">Wedstrijd OH Leuven - Sporting Hasselt</p>
+                        </div>
+                    </div>
+
+                    <p><strong>Verslag</strong><br>
+                        De week begon op zondag met het bijwonen van de wedstrijd OH Leuven tegen Sporting Hasselt, wat
+                        een directe introductie bood in de context van het project. Het live meemaken van een wedstrijd
+                        gaf een concreet beeld van het spel en liet zien welke aspecten relevant kunnen zijn voor
+                        data-analyse. Na de wedstrijd volgde een eerste meeting waarin het project werd toegelicht. We
+                        kregen uitleg over de rol van data-analyse binnen de club, de verwachtingen van de opdracht en
+                        hoe AI vandaag al wordt gebruikt in sportanalyses.</p>
+                    <p>Op maandag kregen we een uitgebreide presentatie over het project en de database waarmee we
+                        zouden werken. De database bleek vrij complex, met meerdere tabellen en onderlinge relaties. Na
+                        deze toelichting werden de teams samengesteld en startten we met een brainstormsessie over onze
+                        aanpak voor de komende dagen. Tijdens de lunch bekeken we samen de film Moneyball, die
+                        inspireerde over hoe data strategisch kan worden ingezet in sport. Deze inspiratie werd
+                        diezelfde middag vertaald naar concrete ideeën over hoe wij onze analyse wilden opbouwen.</p>
+                    <p>Vanaf dinsdag gingen we daadwerkelijk aan de slag. We kregen toegang tot de database en begonnen
+                        met het observeren en begrijpen van de beschikbare data. Al snel merkten we dat niet alle data
+                        relevant was voor onze onderzoeksvraag. Daarom besloten we het dataschema te vereenvoudigen door
+                        overbodige elementen te verwijderen. Dit zorgde ervoor dat we gerichter analyses konden
+                        uitvoeren en efficiënter konden werken. Binnen het team werd de taakverdeling duidelijk gemaakt:
+                        ieder teamlid was verantwoordelijk voor een specifiek onderdeel, maar er bleef voldoende overleg
+                        om alle onderdelen op elkaar af te stemmen.</p>
+
+                    <div class="text-center my-4">
+                        <img src="../Resources/PXL/Afbeelding4.jpg" class="img-fluid rounded shadow-sm w-75"
+                            alt="Presentaties">
+                        <p class="text-muted small">Presentaties op vrijdag</p>
+                    </div>
+
+                    <p>Op vrijdag presenteerden we het eindresultaat aan medewerkers van UCLL en OH Leuven. Ons team
+                        presenteerde de fase “Out of Possession”. Hoewel we niet als winnaars uit de bus kwamen, kregen
+                        we waardevolle feedback over onze analyse en presentatie. De week voelde aan als een
+                        realistische simulatie van een professioneel project, waarin zowel technische als communicatieve
+                        vaardigheden centraal stonden.</p>
+
+                    <div class="reflection-card mt-4 p-4 bg-light border rounded shadow-sm">
+                        <h5 class="mb-3 text-accent">Reflectie</h5>
+                        <p>Terugkijkend op deze activiteit heb ik veel geleerd over de praktische toepassing van
+                            data-analyse en AI binnen de sportwereld. Het meest waardevolle was het inzicht in hoe
+                            complexe datasets vertaald kunnen worden naar concrete, bruikbare inzichten voor een
+                            professionele organisatie. Het project gaf me de kans om te oefenen met het selecteren van
+                            relevante data, het vereenvoudigen van een dataschema en het structureren van informatie,
+                            wat cruciaal bleek voor een efficiënte analyse.</p>
+                        <p>Een sterk punt van mij tijdens het project was dat ik goed kon overzicht behouden in de
+                            complexe dataset en het team kon helpen om de analyse systematisch op te bouwen. Tegelijk
+                            merkte ik dat ik soms te veel tijd besteedde aan details die niet direct relevant waren voor
+                            onze onderzoeksvraag. Dit was een belangrijk leerpunt: ik besefte dat prioriteiten stellen
+                            en het grotere plaatje blijven zien essentieel is in data-analyse. Deze ervaring heeft mijn
+                            vermogen om keuzes te maken in een complexe situatie versterkt.</p>
+                        <p>Ik heb deze opdracht geselecteerd voor mijn portfolio omdat het een duidelijk voorbeeld is
+                            van mijn persoonlijke ontwikkeling: ik heb geleerd complexe data te structureren, keuzes te
+                            maken in analyses, effectief samen te werken in een team en mijn inzichten visueel en
+                            begrijpelijk te presenteren.</p>
+                    </div>
+                </div>
+
+                <hr class="my-5">
+
+                <div class="mb-5">
+                    <h3 class="h4 mb-3">Toreon – Ethical Hacking</h3>
+                    <p><strong>Omschrijving</strong><br>
+                        Tijdens de Ethical Hacking workshop van Toreon maakte ik op een zeer praktische manier kennis
+                        met cybersecurity en penetration testing. In tegenstelling tot een theoretische cursus mochten
+                        we zelf aan de slag met realistische oefeningen die gebaseerd waren op situaties uit het
+                        werkveld. Dit maakte de workshop meteen boeiend en uitdagend, maar ook confronterend, omdat ik
+                        al snel merkte hoeveel kennis, inzicht en precisie er nodig is om beveiligingsproblemen te
+                        herkennen en te benutten.</p>
+                    <p><strong>Verslag</strong><br>
+                        De workshop bestond uit een reeks oefeningen, elk met een aangegeven moeilijkheidsgraad. Elke
+                        oefening draaide rond een webapplicatie waarin bewust beveiligingsfouten waren ingebouwd. Het
+                        was aan ons om deze kwetsbaarheden te ontdekken en te benutten. Aanvankelijk voelde dit erg
+                        onbekend en uitdagend aan, omdat ik weinig ervaring had met hackingtechnieken.</p>
+
+                    <div class="reflection-card mt-4 p-4 bg-light border rounded shadow-sm">
+                        <h5 class="mb-3 text-accent">Reflectie</h5>
+                        <p>Terugkijkend op deze workshop heb ik veel geleerd over zowel technische als mentale
+                            vaardigheden die nodig zijn in cybersecurity. Aanvankelijk merkte ik dat het werken met
+                            webapplicaties en het identificeren van kwetsbaarheden overweldigend kon zijn. Ik begon met
+                            het proberen van willekeurige oplossingen en voelde me vaak vastlopen. Door te analyseren
+                            waarom een bepaalde methode faalde en verschillende strategieën te vergelijken, leerde ik
+                            dat systematisch werken en logisch nadken essentieel zijn in penetration testing.</p>
+                        <p>Een belangrijk leerpunt was het besef dat veiligheid niet iets achteraf is, maar vanaf het
+                            begin van softwareontwikkeling moet worden meegenomen. Door te experimenteren met kwetsbare
+                            applicaties leerde ik hoe kleine fouten – zoals het onvoldoende valideren van
+                            gebruikersinput – grote gevolgen kunnen hebben.</p>
+                    </div>
+                </div>
+
+                <hr class="my-5">
+
+                <div class="mb-5">
+                    <h3 class="h4 mb-3">Hackathon – Hack The Future</h3>
+                    <p><strong>Omschrijving</strong><br>
+                        Op 19 november 2024 nam ik samen met een klasgenoot deel aan de hackathon Hack The Future,
+                        georganiseerd in het Flanders Meeting & Convention Center. Het doel van deze hackathon was om
+                        teams uit te dagen binnen een beperkte tijd een technisch probleem op te lossen en tot een
+                        werkbare oplossing te komen.</p>
+
+                    <div class="text-center my-4">
+                        <img src="../Resources/PXL/Afbeelding5.png" class="img-fluid rounded shadow-sm w-50"
+                            alt="Prijzen Hack The Future">
+                        <p class="text-muted small">Prijzen Hack The Future</p>
+                    </div>
+
+                    <p><strong>Verslag</strong><br>
+                        De hackathon bestond uit een dag vol intensieve opdrachten. Teams kregen verschillende
+                        technische uitdagingen voorgeschoteld en moesten binnen een korte tijd tot een werkbare
+                        oplossing komen. Al snel werd duidelijk dat het niveau hoog lag; veel deelnemers hadden al
+                        meerdere hackathons achter de rug en wisten precies hoe ze een dergelijke uitdaging moesten
+                        aanpakken.</p>
+
+                    <div class="reflection-card mt-4 p-4 bg-light border rounded shadow-sm">
+                        <h5 class="mb-3 text-accent">Reflectie</h5>
+                        <p>Terugkijkend op Hack the Future realiseer ik me hoe belangrijk het is om strategisch en
+                            systematisch te werk te gaan, vooral wanneer tijd en middelen beperkt zijn. Aanvankelijk
+                            voelde ik me onzeker, omdat veel opdrachten complexer waren dan wat ik gewend was. Mijn
+                            eerste instinct was om meteen aan alle aspecten te werken, maar al snel leerde ik dat dit
+                            niet efficiënt is.</p>
+                        <p>Ik heb deze hackathon gekozen voor mijn portfolio omdat het aantoont dat ik bereid ben
+                            uitdagingen aan te gaan, samen te werken en te leren omgaan in een competitieve en
+                            stressvolle omgeving.</p>
+                    </div>
+                </div>
             </div>
         </div>
-    </div>
-
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top d-lg-none">
-        <div class="container">
-            <a class="navbar-brand fw-bold fs-4" href="#home">Jitske</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
-                aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="offcanvas offcanvas-end bg-dark text-white" tabindex="-1" id="offcanvasNavbar"
-                aria-labelledby="offcanvasNavbarLabel">
-                <div class="offcanvas-header">
-                    <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
-                        Navigation
-                    </h5>
-                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
-                        aria-label="Close"></button>
-                </div>
-                <div class="offcanvas-body">
-                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-                        <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="#home"><i class="fa fa-home"></i>
-                                <span>Home</span></a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#aboutMe">
-                                <i class="fa fa-user-circle"></i> <span>About me</span></a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#myStory"><i class="fa fa-newspaper"></i> <span>My
-                                    story</span></a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#career"><i class="fa-solid fa-briefcase"></i>
-                                <span>Career</span></a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#skills">
-                                <i class="fas fa-cogs"></i> <span>Skills</span></a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#contact">
-                                <i class="fa fa-envelope"></i>
-                                <span>Contact</span></a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="Subsites/pxl.html">
-                                <img src="../Resources/pxl.png" alt="PXL Logo" />
-                                <span>PXL</span></a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </nav>
-    <h1 class="section-title">3 Selectie van activiteiten</h1>
-    <div class="mb-4" style="max-width:900px;">
-        <h2 class="mt-4 mb-2" style="color:#4a6fa5;">3.1 Internationale week in Leuven</h2>
-        <h4>Omschrijving</h4>
-        <p>Tijdens de Internationale BusIT-week in Leuven nam ik deel aan een project rond AI en data-analyse binnen
-            de sportcontext, in samenwerking met voetbalclub OH Leuven. Het doel van deze week was om studenten op
-            een realistische manier kennis te laten maken met de werkzaamheden van data-analisten in de sportwereld.
-            Daarnaast werd duidelijk hoe data en AI kunnen bijdragen aan betere inzichten en beslissingen,
-            bijvoorbeeld bij het analyseren van wedstrijden, spelersprestaties en tactische keuzes.</p>
-        <p>De week bood een unieke combinatie van theorie en praktijk, doordat we zowel live een wedstrijd
-            bijwoonden als met een complexe dataset aan de slag gingen. Mijn persoonlijke doelstellingen waren: het
-            uitbreiden van mijn kennis over data-analyse en AI, leren werken met een realistische dataset, en mijn
-            samenwerkings- en analytische vaardigheden verbeteren binnen een multidisciplinair team.</p>
-        <p>Door de projectweek kreeg ik de kans om te ervaren hoe een data-analyseproject in de praktijk verloopt,
-            van het interpreteren van data tot het presenteren van de resultaten aan stakeholders. De activiteit
-            bood tevens een eerste kennismaking met het gebruik van AI-technieken in sport, wat inzicht gaf in de
-            manieren waarop technologie steeds meer invloed heeft op de sportwereld.</p>
-        <h4>Verslag</h4>
-        <p>De week begon op zondag met het bijwonen van de wedstrijd OH Leuven tegen Sporting Hasselt, wat een
-            directe introductie bood in de context van het project. Het live meemaken van een wedstrijd gaf een
-            concreet beeld van het spel en liet zien welke aspecten relevant kunnen zijn voor data-analyse. Na de
-            wedstrijd volgde een eerste meeting waarin het project werd toegelicht. We kregen uitleg over de rol van
-            data-analyse binnen de club, de verwachtingen van de opdracht en hoe AI vandaag al wordt gebruikt in
-            sportanalyses.</p>
-        <p>Op maandag kregen we een uitgebreide presentatie over het project en de database waarmee we zouden
-            werken. De database bleek vrij complex, met meerdere tabellen en onderlinge relaties. Na deze
-            toelichting werden de teams samengesteld en startten we met een brainstormsessie over onze aanpak voor
-            de komende dagen. Tijdens de lunch bekeken we samen de film Moneyball, die inspireerde over hoe data
-            strategisch kan worden ingezet in sport. Deze inspiratie werd diezelfde middag vertaald naar concrete
-            ideeën over hoe wij onze analyse wilden opbouwen.</p>
-        <p>Vanaf dinsdag gingen we daadwerkelijk aan de slag. We kregen toegang tot de database en begonnen met het
-            observeren en begrijpen van de beschikbare data. Al snel merkten we dat niet alle data relevant was voor
-            onze onderzoeksvraag. Daarom besloten we het dataschema te vereenvoudigen door overbodige elementen te
-            verwijderen. Dit zorgde ervoor dat we gerichter analyses konden uitvoeren en efficiënter konden werken.
-            Binnen het team werd de taakverdeling duidelijk gemaakt: ieder teamlid was verantwoordelijk voor een
-            specifiek onderdeel, maar er bleef voldoende overleg om alle onderdelen op elkaar af te stemmen.</p>
-        <p>Onze analyse richtte zich op het verkrijgen van duidelijke en visuele inzichten die relevant waren voor
-            het thema “Out of Possession”. We gebruikten diverse tools en technieken om data te verwerken en te
-            visualiseren, zoals grafieken en heatmaps. Gedurende de week merkten we dat het belangrijk was om zowel
-            technisch precies te werken als efficiënt te blijven. Soms was het een uitdaging om prioriteiten te
-            stellen tussen detailwerk en voortgang, maar dit hebben we opgelost door regelmatige teamoverleggen.</p>
-        <p>Op vrijdag presenteerden we het eindresultaat aan medewerkers van UCLL en OH Leuven. Ons team
-            presenteerde de fase “Out of Possession”. Hoewel we niet als winnaars uit de bus kwamen, kregen we
-            waardevolle feedback over onze analyse en presentatie. De week voelde aan als een realistische simulatie
-            van een professioneel project, waarin zowel technische als communicatieve vaardigheden centraal stonden.
-            Het was een leerzame ervaring die een goed beeld gaf van hoe data-analyse in de sportwereld concreet
-            wordt toegepast.</p>
-        <h4>Reflectie</h4>
-        <p>Terugkijkend op deze activiteit heb ik veel geleerd over de praktische toepassing van data-analyse en AI
-            binnen de sportwereld. Het meest waardevolle was het inzicht in hoe complexe datasets vertaald kunnen
-            worden naar concrete, bruikbare inzichten voor een professionele organisatie. Het project gaf me de kans
-            om te oefenen met het selecteren van relevante data, het vereenvoudigen van een dataschema en het
-            structureren van informatie, wat cruciaal bleek voor een efficiënte analyse.</p>
-        <p>Een sterk punt van mij tijdens het project was dat ik goed kon overzicht behouden in de complexe dataset
-            en het team kon helpen om de analyse systematisch op te bouwen. Tegelijk merkte ik dat ik soms te veel
-            tijd besteedde aan details die niet direct relevant waren voor onze onderzoeksvraag. Dit was een
-            belangrijk leerpunt: ik besefte dat prioriteiten stellen en het grotere plaatje blijven zien essentieel
-            is in data-analyse. Deze ervaring heeft mijn vermogen om keuzes te maken in een complexe situatie
-            versterkt.</p>
-        <p>Tijdens het project kwamen we meerdere uitdagingen tegen. Een van de grootste was het identificeren van
-            welke data écht relevant was voor onze analyse. In het begin was het verleidelijk om alles te
-            onderzoeken, maar door overleg met het team en het toepassen van een kritisch selectieproces, leerden we
-            dat het weglaten van overbodige informatie vaak leidt tot betere resultaten. Dit gaf mij een dieper
-            begrip van het belang van focus en efficiëntie in een projectcontext.</p>
-        <p>Daarnaast gaf het werken in een team van diverse achtergronden mij veel inzichten in communicatie en
-            samenwerking. We moesten regelmatig afstemmen over methodes, verdeling van taken en presentatievormen.
-            Ik merkte dat duidelijke communicatie en het actief luisteren naar ideeën van anderen cruciaal waren om
-            tot een coherent eindresultaat te komen. Deze ervaring benadrukte dat technische vaardigheden alleen
-            niet voldoende zijn; soft skills zoals afstemming, feedback en samenwerking zijn minstens zo belangrijk
-            in een professionele projectsetting.</p>
-        <p>Wat deze activiteit voor mij extra waardevol maakt, is dat ik mijn analytische en creatieve vaardigheden
-            kon combineren. Door inspiratie te halen uit de film Moneyball en dit direct om te zetten naar concrete
-            analysemethoden, leerde ik dat innovatie en creatief denken hand in hand kunnen gaan met systematische
-            data-analyse. Dit was een belangrijke ervaring, omdat het mij liet zien dat je resultaten vaak kunt
-            verbeteren door niet alleen te vertrouwen op standaardmethodes, maar ook op eigen interpretatie en
-            creatieve toepassing.</p>
-        <p>Ik heb deze opdracht geselecteerd voor mijn portfolio omdat het een duidelijk voorbeeld is van mijn
-            persoonlijke ontwikkeling: ik heb geleerd complexe data te structureren, keuzes te maken in analyses,
-            effectief samen te werken in een team en mijn inzichten visueel en begrijpelijk te presenteren. Deze
-            ervaring heeft me niet alleen technisch sterker gemaakt, maar ook mijn kritisch denkvermogen en
-            probleemoplossend vermogen verder ontwikkeld. Het laat zien hoe ik theoretische kennis kan vertalen naar
-            praktische resultaten, wat een belangrijk aspect is van mijn leerproces.</p>
-
-        <h2 class="mt-4 mb-2" style="color:#4a6fa5;">3.2 Toreon – Ethical Hacking</h2>
-        <h4>Omschrijving</h4>
-        <p>Tijdens de Ethical Hacking workshop van Toreon maakte ik op een zeer praktische manier kennis met
-            cybersecurity en penetration testing. In tegenstelling tot een theoretische cursus mochten we zelf aan
-            de slag met realistische oefeningen die gebaseerd waren op situaties uit het werkveld. Dit maakte de
-            workshop meteen boeiend en uitdagend, maar ook confronterend, omdat ik al snel merkte hoeveel kennis,
-            inzicht en precisie er nodig is om beveiligingsproblemen te herkennen en te benutten.</p>
-        <p>De workshop bood een unieke kans om actief te experimenteren met veiligheidsfouten in webapplicaties,
-            zoals SQL-injecties en andere kwetsbaarheden. Mijn persoonlijke doelstellingen waren: ervaring opdoen in
-            praktische cybersecurity, leren omgaan met tools en technieken binnen penetration testing, en mijn
-            logisch denkvermogen en probleemoplossend vermogen verder ontwikkelen.</p>
-        <p>Door deze hands-on aanpak kreeg ik een duidelijk beeld van hoe applicaties omgaan met gebruikersinput,
-            databases en hoe kleine fouten in code grote gevolgen kunnen hebben voor de veiligheid van systemen. Het
-            bood me ook een eerste inzicht in de mindset van een hacker, wat essentieel is om een systeem effectief
-            te beveiligen.</p>
-        <h4>Verslag</h4>
-        <p>De workshop bestond uit een reeks oefeningen, elk met een aangegeven moeilijkheidsgraad. Elke oefening
-            draaide rond een webapplicatie waarin bewust beveiligingsfouten waren ingebouwd. Het was aan ons om deze
-            kwetsbaarheden te ontdekken en te benutten. Aanvankelijk voelde dit erg onbekend en uitdagend aan, omdat
-            ik weinig ervaring had met hackingtechnieken. Veel dingen lukten niet meteen, en soms had ik het gevoel
-            vast te lopen.</p>
-        <p>Door verschillende aanpakken uit te proberen en te experimenteren met tools, kreeg ik gaandeweg beter
-            inzicht in hoe webapplicaties reageren op gebruikersinput en hoe data wordt verwerkt. Wanneer een
-            oefening afgerond was, bekeken de begeleiders de code samen met ons. Ze legden uit waar het proces fout
-            liep en welke beveiligingsprincipes in echte projecten belangrijk zijn. Deze nabesprekingen waren
-            bijzonder waardevol, omdat ze lieten zien hoe kleine nalatigheden in code ernstige gevolgen kunnen
-            hebben en hoe zulke fouten voorkomen kunnen worden.</p>
-        <p>Gedurende de workshop merkte ik dat ik sterke punten heb in logisch denken, volharding en
-            probleemoplossend vermogen. Wanneer iets niet meteen lukte, bleef ik verschillende strategieën proberen
-            totdat ik een werkbare oplossing vond. Tegelijk werd duidelijk dat mijn technische kennis van specifieke
-            tools en technieken in cybersecurity nog beperkt is. Dit besef gaf me niet alleen inzicht in mijn
-            leerpunten, maar ook motivatie om verder te verdiepen in dit vakgebied.</p>
-        <p>De workshop bood een realistische en uitdagende ervaring. Door de praktische aanpak voelde ik de impact
-            van theorie op de praktijk en begreep ik beter waarom cybersecurity vanaf het begin moet worden
-            geïntegreerd in softwareontwikkeling. Het was een leerproces dat zowel technische kennis als analytisch
-            denken combineerde en mij uit mijn comfortzone haalde.</p>
-        <h4>Reflectie</h4>
-        <p>Terugkijkend op deze workshop heb ik veel geleerd over zowel technische als mentale vaardigheden die
-            nodig zijn in cybersecurity. Aanvankelijk merkte ik dat het werken met webapplicaties en het
-            identificeren van kwetsbaarheden overweldigend kon zijn. Ik begon met het proberen van willekeurige
-            oplossingen en voelde me vaak vastlopen. Door te analyseren waarom een bepaalde methode faalde en
-            verschillende strategieën te vergelijken, leerde ik dat systematisch werken en logisch nadenken
-            essentieel zijn in penetration testing. Dit inzicht hielp me mijn aanpak te verbeteren en gaf me een
-            duidelijk beeld van hoe een hacker denkt én hoe een beveiligingsspecialist daartegen moet anticiperen.
-        </p>
-        <p>Een belangrijk leerpunt was het besef dat veiligheid niet iets achteraf is, maar vanaf het begin van
-            softwareontwikkeling moet worden meegenomen. Door te experimenteren met kwetsbare applicaties leerde ik
-            hoe kleine fouten – zoals het onvoldoende valideren van gebruikersinput – grote gevolgen kunnen hebben.
-            Dit heeft mijn bewustzijn van softwareontwikkeling en beveiliging aanzienlijk veranderd.</p>
-        <p>Tijdens de oefeningen ontdekte ik dat ik sterk ben in volharding en logisch analyseren, eigenschappen die
-            cruciaal zijn bij het oplossen van complexe problemen. Tegelijk realiseerde ik me dat mijn kennis van
-            specifieke tools, zoals penetration testing software en geavanceerde technieken, nog beperkt is. In
-            plaats van dit als een tekortkoming te zien, beschouw ik het als een duidelijk ontwikkelpunt en
-            motivatie om mijn vaardigheden verder te verdiepen.</p>
-        <p>Wat deze workshop bijzonder waardevol maakte, was de combinatie van praktijkervaring, begeleiding en
-            feedback. Door samen de fouten in de code te bespreken, kreeg ik inzicht in de denkprocessen achter
-            kwetsbaarheden en leerde ik hoe ik mijn eigen analyses systematischer en effectiever kan uitvoeren. Ik
-            leerde ook het belang van communicatie en samenwerking: het bespreken van methodes en oplossingen met
-            andere deelnemers hielp om nieuwe perspectieven te krijgen en betere strategieën te ontwikkelen.</p>
-        <p>Ik heb deze activiteit opgenomen in mijn portfolio omdat het aantoont dat ik bereid ben om mijn
-            comfortzone te verlaten en uitdagende nieuwe domeinen binnen IT te verkennen. Het laat zien hoe ik
-            praktische problemen analyseer, kritisch reflecteer op mijn aanpak, en concrete leerpunten formuleer. De
-            workshop heeft niet alleen mijn technische kennis en analytische vaardigheden versterkt, maar ook mijn
-            kritisch denkvermogen en probleemoplossend vermogen, wat essentieel is in elk IT-project.</p>
-
-        <h2 class="mt-4 mb-2" style="color:#4a6fa5;">3.3 Hackathon – Hack The Future</h2>
-        <h4>Omschrijving</h4>
-        <p>Op 19 november 2024 nam ik samen met een klasgenoot deel aan de hackathon Hack The Future, georganiseerd
-            in het Flanders Meeting & Convention Center. Het doel van deze hackathon was om teams uit te dagen
-            binnen een beperkte tijd een technisch probleem op te lossen en tot een werkbare oplossing te komen.</p>
-        <p>De activiteit bood een unieke kans om onder hoge tijdsdruk en in een competitieve omgeving te werken,
-            waarbij zowel technische vaardigheden als teamwork en probleemoplossend vermogen essentieel waren. Mijn
-            persoonlijke doelstellingen waren: ervaring opdoen in een intensieve hackathonomgeving, mijn
-            samenwerking en communicatie in stressvolle situaties verbeteren, en mijn technische kennis testen tegen
-            uitdagende opdrachten.</p>
-        <p>Door deel te nemen aan Hack The Future kreeg ik een realistisch beeld van hoe professionele hackathons
-            verlopen en hoe belangrijk het is om strategisch te werken, prioriteiten te stellen en effectief samen
-            te werken om tot oplossingen te komen.</p>
-        <h4>Verslag</h4>
-        <p>De hackathon bestond uit een dag vol intensieve opdrachten. Teams kregen verschillende technische
-            uitdagingen voorgeschoteld en moesten binnen een korte tijd tot een werkbare oplossing komen. Al snel
-            werd duidelijk dat het niveau hoog lag; veel deelnemers hadden al meerdere hackathons achter de rug en
-            wisten precies hoe ze een dergelijke uitdaging moesten aanpakken. Voor ons voelde het aanvankelijk alsof
-            we op achterstand stonden, omdat sommige opdrachten complexer waren dan wat ik tot dan toe in de
-            opleiding had gezien.</p>
-        <p>In plaats van ontmoedigd te raken, besloten mijn klasgenoot en ik ons te richten op haalbare doelen
-            binnen onze kennis en de beschikbare tijd. We bespraken verschillende ideeën, verdeelden de taken en
-            probeerden stap voor stap vooruitgang te boeken. Deze aanpak vereiste constante communicatie, overleg en
-            aanpassing van onze strategie, omdat sommige oplossingen niet meteen werkten.</p>
-        <p>Tijdens de hackathon werd duidelijk hoe cruciaal samenwerking onder tijdsdruk kan zijn. Door elkaar
-            continu te ondersteunen en kennis te delen, konden we ondanks de complexiteit van de opdrachten toch
-            vooruitgang boeken. Hoewel we niet het niveau van sommige andere teams bereikten, was het waardevol om
-            te ervaren hoe een gestructureerde en flexibele aanpak werkt binnen een intensieve projectomgeving.</p>
-        <p>Daarnaast ontdekte ik sterke punten van mezelf, zoals het kunnen doorwerken onder druk en gemotiveerd
-            blijven, zelfs wanneer resultaten niet meteen zichtbaar waren. Tegelijk werd het duidelijk waar mijn
-            kennis nog beperkt is, vooral bij complexe en grootschalige technische oplossingen. Deze ervaring bood
-            een realistisch inzicht in het niveau dat met oefening en ervaring bereikt kan worden, wat
-            tegelijkertijd motiverend werkte.</p>
-        <h4>Reflectie</h4>
-        <p>Terugkijkend op Hack the Future realiseer ik me hoe belangrijk het is om strategisch en systematisch te
-            werk te gaan, vooral wanneer tijd en middelen beperkt zijn. Aanvankelijk voelde ik me onzeker, omdat
-            veel opdrachten complexer waren dan wat ik gewend was. Mijn eerste instinct was om meteen aan alle
-            aspecten te werken, maar al snel leerde ik dat dit niet efficiënt is. Door samen met mijn klasgenoot
-            prioriteiten te stellen, taken te verdelen en onze aanpak stapsgewijs aan te passen, heb ik geleerd hoe
-            belangrijk planning, communicatie en flexibiliteit zijn in een intensieve omgeving.</p>
-        <p>De hackathon confronteerde me met mijn technische beperkingen, zoals het gebrek aan ervaring en complexe
-            oplossingen. In plaats van dit als een falen te zien, heb ik dit gebruikt als motivatie om gericht te
-            leren en mijn kennis uit te breiden. Het gaf me ook inzicht in mijn eigen leerproces: ik begrijp nu
-            beter welke stappen nodig zijn om een technisch probleem effectief aan te pakken, hoe ik kan leren van
-            ervaren deelnemers en hoe ik kan groeien binnen een competitieve context.</p>
-        <p>Een belangrijk leerpunt was dat volharding en mentale veerkracht net zo belangrijk zijn als technische
-            kennis. Door gefocust te blijven en door te zetten, zelfs wanneer opdrachten moeilijk leken, kon ik mijn
-            bijdrage leveren aan het team en leren van de ervaring. Dit versterkte mijn vertrouwen in mijn vermogen
-            om uitdagingen aan te gaan, ook wanneer ze buiten mijn huidige comfortzone liggen.</p>
-        <p>Ik heb deze hackathon gekozen voor mijn portfolio omdat het aantoont dat ik bereid ben uitdagingen aan te
-            gaan, samen te werken en te leren omgaan in een competitieve en stressvolle omgeving. Het laat zien dat
-            ik niet alleen technische kennis kan toepassen, maar ook kan reflecteren op mijn leerproces, mijn aanpak
-            kan verbeteren en mijn vaardigheden kan ontwikkelen, zelfs wanneer het resultaat niet perfect is. Voor
-            mij was dit geen mislukking, maar een belangrijke stap in mijn persoonlijke en professionele
-            ontwikkeling.</p>
-    </div>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
-        crossorigin="anonymous"></script>
-    <script src="./index.js"></script>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../index.js"></script>
 </body>
 
 </html>

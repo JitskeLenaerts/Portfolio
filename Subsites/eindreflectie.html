@@ -4,158 +4,99 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Portfolio of Jitske Lenaerts</title>
-
+    <title>Eindreflectie | Jitske Lenaerts</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" />
-    <link href="./index.css" rel="stylesheet" />
+    <link href="../index.css" rel="stylesheet" />
     <link href="./pxl.css" rel="stylesheet" />
 </head>
 
-<body>
-    <div class="d-none d-lg-flex vh-100 align-items-center position-fixed start-0 top-0 z-1" role="navigation">
-        <div class="p-2">
-            <div id="mainNav">
-                <ul class="list-unstyled rounded ms-2">
-                    <li>
-                        <a class="vlink rounded" href="#home">
-                            <i class="fa fa-home"></i> <span>Home</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a class="vlink rounded" href="#aboutMe">
-                            <i class="fa fa-user-circle"></i> <span>About me</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a class="vlink rounded" href="#myStory">
-                            <i class="fa fa-newspaper"></i> <span>My story</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a class="vlink rounded" href="#career">
-                            <i class="fa-solid fa-briefcase"></i> <span>Career</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a class="vlink rounded" href="#skills">
-                            <i class="fas fa-cogs"></i> <span>Skills</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a class="vlink rounded" href="#contact">
-                            <i class="fa fa-envelope"></i> <span>Contact</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a class="vlink rounded" href="Subsites/pxl.html">
-                            <img src="./Resources/pxl.png" alt="PXL Logo" class="career-logo rounded" />
-                        </a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </div>
+<body class="bg-light">
+    <div id="nav-placeholder"></div>
 
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top d-lg-none">
-        <div class="container">
-            <a class="navbar-brand fw-bold fs-4" href="#home">Jitske</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
-                aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="offcanvas offcanvas-end bg-dark text-white" tabindex="-1" id="offcanvasNavbar"
-                aria-labelledby="offcanvasNavbarLabel">
-                <div class="offcanvas-header">
-                    <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
-                        Navigation
-                    </h5>
-                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
-                        aria-label="Close"></button>
+    <!-- Hero Banner -->
+    <section class="pxl-hero d-flex align-items-center justify-content-center mb-5">
+        <div class="pxl-overlay"></div>
+        <div class="container position-relative text-center">
+            <h1 class="display-4 fw-bold mb-2" style="color:var(--pxl-accent); text-shadow:0 2px 12px #2226;">
+                Eindreflectie</h1>
+        </div>
+    </section>
+
+    <main class="container pxl-content-wrapper py-4">
+        <div class="row justify-content-center">
+            <div class="col-lg-10 pxl-card p-4 p-md-5 mb-5">
+                <h2 class="text-accent mb-3">Eindreflectie</h2>
+                <div class="reflectie-content">
+                    <p>Wanneer ik terugkijk op mijn traject binnen deze opleiding, zie ik vooral een proces van groei.
+                        Ik ben gestart met een algemene interesse in IT, maar zonder een duidelijk beeld van waar mijn
+                        sterktes lagen of hoe ik mij verder wilde ontwikkelen. Doorheen de opleiding en de verschillende
+                        activiteiten heb ik niet alleen nieuwe kennis opgedaan, maar vooral geleerd hoe ik leer,
+                        samenwerk en omga met uitdagingen. Dat maakt voor mij het grootste verschil met hoe ik aan deze
+                        opleiding begon.</p>
+
+                    <p>Mijn doelen aan het begin van dit traject waren vooral gericht op het verwerven van technische
+                        vaardigheden en het behalen van goede resultaten. Gaandeweg zijn die doelen verschoven. Vandaag
+                        vind ik het minstens even belangrijk om kritisch te reflecteren op mijn werk en om open te staan
+                        voor feedback. Ik heb geleerd dat groei niet altijd zichtbaar is in cijfers of eindresultaten,
+                        maar vaak te maken heeft met hoe je omgaat met moeilijkheden en onzekerheden.</p>
+
+                    <p>Wat ik zeker heb bijgeleerd, is dat samenwerken een cruciale rol speelt binnen IT. Projecten
+                        zoals de BusIT-week en activiteiten zoals hackathons hebben mij duidelijk gemaakt dat goede
+                        communicatie, taakverdeling en wederzijds begrip vaak belangrijker zijn dan puur technische
+                        kennis. Ik heb geleerd om mijn ideeën beter te verwoorden, naar anderen te luisteren en mijn
+                        eigen standpunt bij te sturen wanneer dat nodig is. Tegelijk heb ik ontdekt dat ik goed
+                        functioneer wanneer ik een duidelijke rol heb binnen een team en het doel volledig is
+                        geanalyseerd.</p>
+
+                    <p>Mijn sterktes liggen voornamelijk in mijn analytische ingesteldheid, mijn doorzettingsvermogen en
+                        mijn bereidheid om bij te leren. Wanneer ik geconfronteerd word met iets wat ik nog niet ken,
+                        probeer ik het stap voor stap te ontleden in plaats van het te vermijden. Ik merk wel dat ik
+                        soms te kritisch ben voor mezelf en dat ik de neiging heb om te blijven sleutelen aan details.
+                        In de toekomst wil ik leren om sneller beslissingen te nemen en meer vertrouwen te hebben in
+                        mijn eigen keuzes.</p>
+
+                    <p class="mb-3">Om mij blijvend te ontwikkelen, wil ik blijven inzetten op praktijkervaring en
+                        zelfreflectie. Ik wil mezelf blijven uitdagen door nieuwe technologieën te verkennen, feedback
+                        te vragen en actief deel te nemen aan projecten buiten de standaard lessen. Daarnaast wil ik
+                        blijven werken aan mijn communicatieve vaardigheden, zeker in groepscontexten.</p>
+
+                    <div class="reflection-card p-4 mb-3">
+                        <h4 class="h5 fw-bold mb-3"><i class="fas fa-star text-primary me-2"></i>Link met de X-Factor
+                        </h4>
+                        <p>Wanneer ik mijn traject link aan de X-Factor, zie ik duidelijke raakvlakken. Ik heb geleerd
+                            om samen te werken met verschillende profielen en achtergronden, wat aansluit bij
+                            <strong>internationaal en multidisciplinair samenwerken</strong>. Mijn bereidheid om nieuwe
+                            uitdagingen aan te gaan en buiten mijn comfortzone te treden toont <strong>ondernemingszin
+                                en motivatie</strong>.
+                        </p>
+                        <p><strong>Empathie</strong> komt voor mij tot uiting in het rekening houden met anderen binnen
+                            een team en in het streven naar oplossingen die niet alleen technisch correct zijn, maar ook
+                            bruikbaar en doordacht. <strong>Duurzaamheid</strong> zie ik terug in mijn groeiende besef
+                            dat IT-oplossingen toekomstgericht en verantwoord moeten zijn.</p>
+                    </div>
+
+                    <p class="lead fw-bold text-dark ">Conclusie</p>
+                    <p>Wat mijn toekomst betreft, zie ik mezelf verder evolueren binnen de IT-wereld, zonder vast te
+                        pinnen op één eindpunt. Ik wil blijven leren, mezelf blijven ontwikkelen en stap voor stap
+                        groeien in verantwoordelijkheid. De opleiding heeft mij geen kant-en-klaar profiel gegeven, maar
+                        wel een stevige basis en het vertrouwen dat ik mijn weg kan vinden. Dat is voor mij de grootste
+                        meerwaarde van dit traject.</p>
                 </div>
-                <div class="offcanvas-body">
-                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-                        <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="#home"><i class="fa fa-home"></i>
-                                <span>Home</span></a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#aboutMe">
-                                <i class="fa fa-user-circle"></i> <span>About me</span></a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#myStory"><i class="fa fa-newspaper"></i> <span>My
-                                    story</span></a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#career"><i class="fa-solid fa-briefcase"></i>
-                                <span>Career</span></a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#skills">
-                                <i class="fas fa-cogs"></i> <span>Skills</span></a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#contact">
-                                <i class="fa fa-envelope"></i>
-                                <span>Contact</span></a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="Subsites/pxl.html">
-                                <img src="./Resources/pxl.png" alt="PXL Logo" />
-                                <span>PXL</span></a>
-                        </li>
-                    </ul>
+
+                <div class=" text-center mt-5">
+                    <img src="../Resources/PXL/Afbeelding6.jpg" alt="PXL X-Factor"
+                        class="img-fluid rounded shadow-lg border" style="max-height: 450px;">
+                    <p class="mt-3 text-muted small italic">PXL X-Factor</p>
                 </div>
             </div>
         </div>
-    </nav>
-    <h1 class="section-title">4 Eindreflectie</h1>
-    <div class="mb-4" style="max-width:900px;">
-        <p>Wanneer ik terugkijk op mijn traject binnen deze opleiding, zie ik vooral een proces van groei. Ik ben
-            gestart met een algemene interesse in IT, maar zonder een duidelijk beeld van waar mijn sterktes lagen
-            of hoe ik mij verder wilde ontwikkelen. Doorheen de opleiding en de verschillende activiteiten heb ik
-            niet alleen nieuwe kennis opgedaan, maar vooral geleerd hoe ik leer, samenwerk en omga met uitdagingen.
-            Dat maakt voor mij het grootste verschil met hoe ik aan deze opleiding begon.</p>
-        <p>Mijn doelen aan het begin van dit traject waren vooral gericht op het verwerven van technische
-            vaardigheden en het behalen van goede resultaten. Gaandeweg zijn die doelen verschoven. Vandaag vind ik
-            het minstens even belangrijk om kritisch te reflecteren op mijn werk en om open te staan voor feedback.
-            Ik heb geleerd dat groei niet altijd zichtbaar is in cijfers of eindresultaten, maar vaak te maken heeft
-            met hoe je omgaat met moeilijkheden en onzekerheden.</p>
-        <p>Wat ik zeker heb bijgeleerd, is dat samenwerken een cruciale rol speelt binnen IT. Projecten zoals de
-            BusIT-week en activiteiten zoals hackathons hebben mij duidelijk gemaakt dat goede communicatie,
-            taakverdeling en wederzijds begrip vaak belangrijker zijn dan puur technische kennis. Ik heb geleerd om
-            mijn ideeën beter te verwoorden, naar anderen te luisteren en mijn eigen standpunt bij te sturen wanneer
-            dat nodig is. Tegelijk heb ik ontdekt dat ik goed functioneer wanneer ik een duidelijke rol heb binnen
-            een team en het doel volledig is geanalyseerd.</p>
-        <p>Mijn sterktes liggen voornamelijk in mijn analytische ingesteldheid, mijn doorzettingsvermogen en mijn
-            bereidheid om bij te leren. Wanneer ik geconfronteerd word met iets wat ik nog niet ken, probeer ik het
-            stap voor stap te ontleden in plaats van het te vermijden. Ik merk wel dat ik soms te kritisch ben voor
-            mezelf en dat ik de neiging heb om te blijven sleutelen aan details. In de toekomst wil ik leren om
-            sneller beslissingen te nemen en meer vertrouwen te hebben in mijn eigen keuzes.</p>
-        <p>Om mij blijvend te ontwikkelen, wil ik blijven inzetten op praktijkervaring en zelfreflectie. Ik wil
-            mezelf blijven uitdagen door nieuwe technologieën te verkennen, feedback te vragen en actief deel te
-            nemen aan projecten buiten de standaard lessen. Daarnaast wil ik blijven werken aan mijn communicatieve
-            vaardigheden, zeker in groepscontexten.</p>
-        <p>Wanneer ik mijn traject link aan de X-Factor, zie ik duidelijke raakvlakken. Ik heb geleerd om samen te
-            werken met verschillende profielen en achtergronden, wat aansluit bij internationaal en
-            multidisciplinair samenwerken. Mijn bereidheid om nieuwe uitdagingen aan te gaan en buiten mijn
-            comfortzone te treden toont ondernemingszin en motivatie. Empathie komt voor mij tot uiting in het
-            rekening houden met anderen binnen een team en in het streven naar oplossingen die niet alleen technisch
-            correct zijn, maar ook bruikbaar en doordacht. Duurzaamheid zie ik terug in mijn groeiende besef dat
-            IT-oplossingen toekomstgericht en verantwoord moeten zijn.</p>
-        <p>Wat mijn toekomst betreft, zie ik mezelf verder evolueren binnen de IT-wereld, zonder vast te pinnen op
-            één eindpunt. Ik wil blijven leren, mezelf blijven ontwikkelen en stap voor stap groeien in
-            verantwoordelijkheid. De opleiding heeft mij geen kant-en-klaar profiel gegeven, maar wel een stevige
-            basis en het vertrouwen dat ik mijn weg kan vinden. Dat is voor mij de grootste meerwaarde van dit
-            traject.</p>
-    </div>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
-        crossorigin="anonymous"></script>
-    <script src="./index.js"></script>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../index.js"></script>
 </body>
 
 </html>
