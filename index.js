@@ -1,3 +1,10 @@
+window.dataLayer = window.dataLayer || [];
+function gtag() {
+  dataLayer.push(arguments);
+}
+gtag("js", new Date());
+gtag("config", "G-MX7MEM59RR");
+
 document.addEventListener("DOMContentLoaded", function () {
   // =======================================================
   // TYPING EFFECT FOR HERO SECTION

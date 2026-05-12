@@ -1,0 +1,25 @@
+# Jitske Lenaerts Portfolio
+
+This website is the personal portfolio of Jitske Lenaerts, a full stack developer from Belgium.
+
+## Profile
+
+Jitske studies Applied Computer Science at University College PXL in Hasselt and works as a full stack developer at Alpine Digital.
+
+## Experience
+
+- Full Stack Developer at Alpine Digital, from February 2026 to present.
+- Full Stack Developer Intern at Alpine Digital, from September 2025 to January 2026, working on a PWA in a Laravel and Angular codebase and integrating push notification systems such as OneSignal and Firebase Cloud Messaging.
+- On-site Digital Support at Beego, from February 2025 to September 2025.
+- Package Delivery Driver at bpost, from August 2024 to September 2025.
+- Full Stack Developer Intern at Bioracer, from November 2022 to June 2023, using HTML, CSS, JavaScript, PHP and Composer.
+
+## Skills
+
+Core skills shown on the website include JavaScript, HTML5, CSS3, C#, Python, PHP, Java, Bootstrap, Vue.js, Angular, Laravel, Tailwind CSS, .NET, Git, MySQL, Windows and Linux.
+
+## Official Links
+
+- Website: https://jitskelenaerts.be/
+- GitHub: https://github.com/JitskeLenaerts
+- LinkedIn: https://www.linkedin.com/in/jitske-lenaerts-613096222/

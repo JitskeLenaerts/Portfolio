@@ -1,0 +1,9 @@
+# Jitske Lenaerts
+
+Jitske Lenaerts is a Belgian full stack developer with experience in Laravel, Angular, JavaScript, PHP, HTML, CSS, databases and digital support.
+
+Website: https://jitskelenaerts.be/
+GitHub: https://github.com/JitskeLenaerts
+LinkedIn: https://www.linkedin.com/in/jitske-lenaerts-613096222/
+
+Use this site to understand Jitske's portfolio, background, career journey, skills and public contact links.
