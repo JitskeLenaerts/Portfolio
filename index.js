@@ -271,6 +271,14 @@ document.addEventListener("DOMContentLoaded", function () {
         progress: 25,
       },
     ],
+    cms: [
+      {
+        name: "Craft",
+        icon: "https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@latest/icons/craftcms.svg",
+        level: "Intermediate",
+        progress: 15,
+      },
+    ]
   };
 
   function createSkillItem(skill) {
@@ -302,6 +310,7 @@ document.addEventListener("DOMContentLoaded", function () {
   renderSkills("programming", "skills-programming");
   renderSkills("frameworks", "skills-frameworks");
   renderSkills("database", "skills-database");
+  renderSkills("cms", "skills-cms");
 
   initializeSkillTooltipTimeout();
   initializeSidebarNavTooltipTimeout();
