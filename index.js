@@ -273,7 +273,7 @@ document.addEventListener("DOMContentLoaded", function () {
     ],
     cms: [
       {
-        name: "Craft",
+        name: "Craft CMS",
         icon: "https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@latest/icons/craftcms.svg",
         level: "Basic",
         progress: 25,
