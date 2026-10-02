@@ -276,7 +276,7 @@ document.addEventListener("DOMContentLoaded", function () {
         name: "Craft",
         icon: "https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@latest/icons/craftcms.svg",
         level: "Basic",
-        progress: 15,
+        progress: 25,
       },
     ]
   };
