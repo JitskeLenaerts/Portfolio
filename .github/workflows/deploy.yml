@@ -1,0 +1,64 @@
+name: Deploy to GitHub Pages
+
+# Runs on every push to main. The site is deployed by GitHub Actions, so first
+# set Settings → Pages → Build and deployment → Source to "GitHub Actions".
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Let a newer deploy cancel an in-progress one.
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      # Copy the publishable files into _site, leaving out git/CI/internal dirs.
+      - name: Stage site files
+        run: |
+          mkdir -p _site
+          rsync -a \
+            --exclude='.git' \
+            --exclude='.github' \
+            --exclude='.claude' \
+            --exclude='_site' \
+            ./ _site/
+
+      # Append a content hash to the CSS/JS links so browsers always fetch the
+      # new version after a deploy — no manual cache-busting needed. The hash
+      # only changes when the file itself changes, so unchanged assets stay
+      # cached. The repo's index.html stays clean; only the deployed copy in
+      # _site is rewritten.
+      - name: Cache-bust CSS and JS
+        run: |
+          CSS_HASH=$(md5sum _site/index.css | cut -c1-8)
+          JS_HASH=$(md5sum _site/index.js | cut -c1-8)
+          sed -i "s#\./index\.css#./index.css?v=${CSS_HASH}#g" _site/index.html
+          sed -i "s#\./index\.js#./index.js?v=${JS_HASH}#g" _site/index.html
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
