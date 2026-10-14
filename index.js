@@ -162,123 +162,51 @@ document.addEventListener("DOMContentLoaded", function () {
   // DYNAMIC SKILLS RENDERING
   // =======================================================
 
+  // The level label is derived from the percentage, so each skill only needs a number.
+  const SKILL_LEVELS = [
+    { min: 81, label: "Advanced" },
+    { min: 61, label: "Proficient" },
+    { min: 41, label: "Intermediate" },
+    { min: 26, label: "Learning" },
+    { min: 0, label: "Basic" },
+  ];
+
+  const levelFor = (progress) =>
+    SKILL_LEVELS.find((level) => progress >= level.min).label;
+
+  // Icon helpers keep the skill list short and readable.
+  const devicon = (path) =>
+    `https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/${path}.svg`;
+  const simpleicon = (name) =>
+    `https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@latest/icons/${name}.svg`;
+
   const skillsData = {
     programming: [
-      {
-        name: "HTML5",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg",
-        level: "Advanced",
-        progress: 85,
-      },
-      {
-        name: "CSS3",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg",
-        level: "Proficient",
-        progress: 75,
-      },
-      {
-        name: "JavaScript",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg",
-        level: "Proficient",
-        progress: 75,
-      },
-      {
-        name: "Java",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg",
-        level: "Intermediate",
-        progress: 60,
-      },
-      {
-        name: "Python",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
-        level: "Intermediate",
-        progress: 55,
-      },
-      {
-        name: "PHP",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg",
-        level: "Intermediate",
-        progress: 50,
-      },
-      {
-        name: "C#",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg",
-        level: "Basic",
-        progress: 25,
-      },
+      { name: "HTML5", icon: devicon("html5/html5-original"), progress: 85 },
+      { name: "CSS3", icon: devicon("css3/css3-original"), progress: 75 },
+      { name: "JavaScript", icon: devicon("javascript/javascript-original"), progress: 75 },
+      { name: "Java", icon: devicon("java/java-original"), progress: 60 },
+      { name: "Python", icon: devicon("python/python-original"), progress: 55 },
+      { name: "PHP", icon: devicon("php/php-original"), progress: 50 },
+      { name: "C#", icon: devicon("csharp/csharp-original"), progress: 25 },
     ],
     frameworks: [
-      {
-        name: "Git",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg",
-        level: "Advanced",
-        progress: 90,
-      },
-      {
-        name: "Laravel",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg",
-        level: "Proficient",
-        progress: 75,
-      },
-      {
-        name: "Bootstrap",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg",
-        level: "Proficient",
-        progress: 75,
-      },
-      {
-        name: "Angular",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg",
-        level: "Proficient",
-        progress: 75,
-      },
-      {
-        name: "Tailwind CSS",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg",
-        level: "Proficient",
-        progress: 75,
-      },
-      {
-        name: ".NET",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dot-net/dot-net-original.svg",
-        level: "Intermediate",
-        progress: 45,
-      },
-      {
-        name: "Vue.js",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg",
-        level: "Learning",
-        progress: 35,
-      },
+      { name: "Git", icon: devicon("git/git-original"), progress: 90 },
+      { name: "Laravel", icon: devicon("laravel/laravel-original"), progress: 75 },
+      { name: "Bootstrap", icon: devicon("bootstrap/bootstrap-original"), progress: 75 },
+      { name: "Angular", icon: devicon("angular/angular-original"), progress: 75 },
+      { name: "Tailwind CSS", icon: devicon("tailwindcss/tailwindcss-original"), progress: 75 },
+      { name: ".NET", icon: devicon("dot-net/dot-net-original"), progress: 45 },
+      { name: "Vue.js", icon: devicon("vuejs/vuejs-original"), progress: 35 },
     ],
     database: [
-      {
-        name: "Windows",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg",
-        level: "Advanced",
-        progress: 85,
-      },
-      {
-        name: "MySQL",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg",
-        level: "Proficient",
-        progress: 65,
-      },
-      {
-        name: "Linux",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg",
-        level: "Basic",
-        progress: 25,
-      },
+      { name: "Windows", icon: devicon("windows11/windows11-original"), progress: 85 },
+      { name: "MySQL", icon: devicon("mysql/mysql-original"), progress: 65 },
+      { name: "Linux", icon: devicon("linux/linux-original"), progress: 25 },
     ],
     cms: [
-      {
-        name: "Craft CMS",
-        icon: "https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@latest/icons/craftcms.svg",
-        level: "Basic",
-        progress: 25,
-      },
-    ]
+      { name: "Craft CMS", icon: simpleicon("craftcms"), progress: 25 },
+    ],
   };
 
   function createSkillItem(skill) {
@@ -294,24 +222,71 @@ document.addEventListener("DOMContentLoaded", function () {
             <div class="skill-bar">
               <div class="skill-progress" style="width: ${width}%;"></div>
             </div>
-            <span class="skill-percentage">${skill.level}</span>
+            <span class="skill-percentage">${levelFor(width)}</span>
           </div>
         </div>
       </div>
     `;
   }
 
-  function renderSkills(category, containerId) {
-    const container = document.getElementById(containerId);
-    if (container && skillsData[category]) {
+  function renderSkills(category) {
+    const container = document.getElementById(`skills-${category}`);
+    if (container) {
       container.innerHTML = skillsData[category].map(createSkillItem).join("");
     }
   }
 
-  renderSkills("programming", "skills-programming");
-  renderSkills("frameworks", "skills-frameworks");
-  renderSkills("database", "skills-database");
-  renderSkills("cms", "skills-cms");
+  Object.keys(skillsData).forEach(renderSkills);
+
+  // =======================================================
+  // "OPEN TO WORK" TERMINAL — CLOSE BUTTON EASTER EGG (fake BSOD)
+  // =======================================================
+
+  function initializeOpenToWorkEasterEgg() {
+    const terminal = document.querySelector(".otw-terminal");
+    if (!terminal) return;
+    const closeBtn = terminal.querySelector(".otw-close");
+    if (!closeBtn) return;
+
+    let crashing = false;
+
+    closeBtn.addEventListener("click", function () {
+      if (crashing) return;
+      crashing = true;
+      terminal.classList.add("otw-crashed");
+
+      const bsod = document.createElement("div");
+      bsod.className = "otw-bsod";
+      bsod.innerHTML =
+        '<div class="otw-bsod-face">:(</div>' +
+        '<p class="otw-bsod-text">This developer ran into an opportunity and is now <b>open to work</b>.</p>' +
+        '<p class="otw-bsod-progress"><span class="otw-bsod-pct">0</span>% complete · collecting offers</p>' +
+        '<p class="otw-bsod-hint">Hire Jitske to resolve this issue.</p>';
+      terminal.appendChild(bsod);
+
+      const pct = bsod.querySelector(".otw-bsod-pct");
+      let progress = 0;
+      const counter = setInterval(function () {
+        progress += Math.floor(Math.random() * 9) + 3;
+        if (progress >= 100) {
+          progress = 100;
+          clearInterval(counter);
+          setTimeout(reboot, 1200);
+        }
+        pct.textContent = progress;
+      }, 400);
+
+      function reboot() {
+        bsod.classList.add("reboot");
+        bsod.innerHTML = '<div class="otw-bsod-reboot">Rebooting…</div>';
+        setTimeout(function () {
+          bsod.remove();
+          terminal.classList.remove("otw-crashed");
+          crashing = false;
+        }, 1900);
+      }
+    });
+  }
 
   initializeSkillTooltipTimeout();
   initializeSidebarNavTooltipTimeout();
@@ -319,4 +294,5 @@ document.addEventListener("DOMContentLoaded", function () {
   calculateAge();
   initializeMobileNavigation();
   initializeSmoothScroll();
+  initializeOpenToWorkEasterEgg();
 });
