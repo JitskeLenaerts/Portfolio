@@ -1,3 +1,18 @@
+# HTML/CSS/JS: always revalidate so a new deploy is picked up immediately
+# (no manual cache-busting needed). The browser still caches, but asks the
+# server via ETag whether the file changed — a cheap 304 when it didn't.
+/
+  Cache-Control: no-cache
+
+/index.html
+  Cache-Control: no-cache
+
+/index.css
+  Cache-Control: no-cache
+
+/index.js
+  Cache-Control: no-cache
+
 /*
   Strict-Transport-Security: max-age=31536000; includeSubDomains
   Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-79BfrsRujUgNFTfDLlepl+shcZ4pikmZmHFc1gGXT0Q=' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com; img-src 'self' data: https://cdn.jsdelivr.net https://www.googletagmanager.com; font-src 'self' data: https://cdn.jsdelivr.net https://cdnjs.cloudflare.com; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
