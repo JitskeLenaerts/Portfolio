@@ -304,8 +304,8 @@ ul {
 }
 
 .profile-img {
-    width: 250px;
-    height: 250px;
+    width: 350px;
+    height: 350px;
     border-radius: 50%;
     object-fit: cover;
     border: 5px solid #00ffbf;
@@ -624,47 +624,6 @@ ul {
     white-space: nowrap;
     min-width: 80px;
     text-align: right;
-}
-
-/* Progress Bar Width Classes */
-.skill-progress-75 {
-    width: 75%;
-}
-
-.skill-progress-85 {
-    width: 85%;
-}
-
-.skill-progress-60 {
-    width: 60%;
-}
-
-.skill-progress-55 {
-    width: 55%;
-}
-
-.skill-progress-50 {
-    width: 50%;
-}
-
-.skill-progress-70 {
-    width: 70%;
-}
-
-.skill-progress-35 {
-    width: 35%;
-}
-
-.skill-progress-45 {
-    width: 45%;
-}
-
-.skill-progress-25 {
-    width: 25%;
-}
-
-.skill-progress-28 {
-    width: 28%;
 }
 
 /* Skills Note Section */

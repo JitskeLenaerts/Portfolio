@@ -1,23 +1,22 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="Portfolio of Jitske Lenaerts, a Belgian full stack developer focused on web development, Laravel, Angular, JavaScript, PHP and digital support."
-    />
 
-    <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://jitskelenaerts.be/" />
-    <title>Portfolio of Jitske Lenaerts</title>
-    <script type="application/ld+json">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description"
+    content="Portfolio of Jitske Lenaerts, a Belgian full stack developer focused on web development, Laravel, Angular, JavaScript, PHP and digital support." />
+
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://jitskelenaerts.be/" />
+  <title>Portfolio of Jitske Lenaerts</title>
+  <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Jitske Lenaerts",
         "url": "https://jitskelenaerts.be/",
-        "image": "https://jitskelenaerts.be/Resources/jitske.jpg",
+        "image": "https://jitskelenaerts.be/Resources/jitskev2.jpg",
         "jobTitle": "Full Stack Developer",
         "worksFor": {
           "@type": "Organization",
@@ -43,452 +42,359 @@
       }
     </script>
 
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
-      crossorigin="anonymous"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css"
-    />
-    <link href="./index.css" rel="stylesheet" />
-  </head>
-  <script
-    async
-    src="https://www.googletagmanager.com/gtag/js?id=G-MX7MEM59RR"
-  ></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" />
+  <link href="./index.css" rel="stylesheet" />
+</head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MX7MEM59RR"></script>
 
-  <body>
-    <div
-      class="d-none d-lg-flex vh-100 align-items-center position-fixed start-0 top-0 z-1"
-      role="navigation"
-    >
-      <div class="p-2">
-        <div id="mainNav">
-          <ul class="list-unstyled rounded ms-2">
-            <li>
-              <a class="vlink rounded" href="#home">
-                <i class="fa fa-home"></i> <span>Home</span>
-              </a>
+<body>
+  <div class="d-none d-lg-flex vh-100 align-items-center position-fixed start-0 top-0 z-1" role="navigation">
+    <div class="p-2">
+      <div id="mainNav">
+        <ul class="list-unstyled rounded ms-2">
+          <li>
+            <a class="vlink rounded" href="#home">
+              <i class="fa fa-home"></i> <span>Home</span>
+            </a>
+          </li>
+          <li>
+            <a class="vlink rounded" href="#aboutMe">
+              <i class="fa fa-user-circle"></i> <span>About me</span>
+            </a>
+          </li>
+          <li>
+            <a class="vlink rounded" href="#myStory">
+              <i class="fa fa-newspaper"></i> <span>My story</span>
+            </a>
+          </li>
+          <li>
+            <a class="vlink rounded" href="#career">
+              <i class="fa-solid fa-briefcase"></i> <span>Career</span>
+            </a>
+          </li>
+          <li>
+            <a class="vlink rounded" href="#skills">
+              <i class="fas fa-cogs"></i> <span>Skills</span>
+            </a>
+          </li>
+          <li>
+            <a class="vlink rounded" href="#contact">
+              <i class="fa fa-envelope"></i> <span>Contact</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top d-lg-none">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-4" href="#home">Jitske</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
+        aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="offcanvas offcanvas-end bg-dark text-white" tabindex="-1" id="offcanvasNavbar"
+        aria-labelledby="offcanvasNavbarLabel">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
+            Navigation
+          </h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+            aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#home"><i class="fa fa-home"></i>
+                <span>Home</span></a>
             </li>
-            <li>
-              <a class="vlink rounded" href="#aboutMe">
-                <i class="fa fa-user-circle"></i> <span>About me</span>
-              </a>
+            <li class="nav-item">
+              <a class="nav-link" href="#aboutMe">
+                <i class="fa fa-user-circle"></i> <span>About me</span></a>
             </li>
-            <li>
-              <a class="vlink rounded" href="#myStory">
-                <i class="fa fa-newspaper"></i> <span>My story</span>
-              </a>
+            <li class="nav-item">
+              <a class="nav-link" href="#myStory"><i class="fa fa-newspaper"></i> <span>My story</span></a>
             </li>
-            <li>
-              <a class="vlink rounded" href="#career">
-                <i class="fa-solid fa-briefcase"></i> <span>Career</span>
-              </a>
+            <li class="nav-item">
+              <a class="nav-link" href="#career"><i class="fa-solid fa-briefcase"></i> <span>Career</span></a>
             </li>
-            <li>
-              <a class="vlink rounded" href="#skills">
-                <i class="fas fa-cogs"></i> <span>Skills</span>
-              </a>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">
+                <i class="fas fa-cogs"></i> <span>Skills</span></a>
             </li>
-            <li>
-              <a class="vlink rounded" href="#contact">
-                <i class="fa fa-envelope"></i> <span>Contact</span>
-              </a>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">
+                <i class="fa fa-envelope"></i>
+                <span>Contact</span></a>
             </li>
           </ul>
         </div>
       </div>
     </div>
+  </nav>
 
-    <nav
-      class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top d-lg-none"
-    >
+  <header class="hero-section vh-100 position-relative" id="home">
+    <img class="hero-image" src="./Resources/laptop.jpg" alt="Laptop" />
+    <div class="hero-overlay"></div>
+    <h1 id="typing-effect" class="text-center text-white"></h1>
+  </header>
+
+  <main>
+    <section class="section-padding" id="aboutMe">
       <div class="container">
-        <a class="navbar-brand fw-bold fs-4" href="#home">Jitske</a>
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-bs-toggle="offcanvas"
-          data-bs-target="#offcanvasNavbar"
-          aria-controls="offcanvasNavbar"
-          aria-label="Toggle navigation"
-        >
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div
-          class="offcanvas offcanvas-end bg-dark text-white"
-          tabindex="-1"
-          id="offcanvasNavbar"
-          aria-labelledby="offcanvasNavbarLabel"
-        >
-          <div class="offcanvas-header">
-            <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
-              Navigation
-            </h5>
-            <button
-              type="button"
-              class="btn-close btn-close-white"
-              data-bs-dismiss="offcanvas"
-              aria-label="Close"
-            ></button>
+        <h2 class="section-title text-center mb-5">ABOUT ME</h2>
+        <div class="row align-items-center justify-content-center">
+          <div class="col-12 col-md-5 text-center mb-4 mb-md-0">
+            <img id="jitske" src="./Resources/jitskev3.jpg" alt="Portrait of Jitske Lenaerts"
+              class="img-fluid profile-img" />
           </div>
-          <div class="offcanvas-body">
-            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-              <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#home"
-                  ><i class="fa fa-home"></i> <span>Home</span></a
-                >
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#aboutMe">
-                  <i class="fa fa-user-circle"></i> <span>About me</span></a
-                >
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#myStory"
-                  ><i class="fa fa-newspaper"></i> <span>My story</span></a
-                >
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#career"
-                  ><i class="fa-solid fa-briefcase"></i> <span>Career</span></a
-                >
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#skills">
-                  <i class="fas fa-cogs"></i> <span>Skills</span></a
-                >
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#contact">
-                  <i class="fa fa-envelope"></i>
-                  <span>Contact</span></a
-                >
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </nav>
-
-    <header class="hero-section vh-100 position-relative" id="home">
-      <img class="hero-image" src="./Resources/laptop.jpg" alt="Laptop" />
-      <div class="hero-overlay"></div>
-      <h1 id="typing-effect" class="text-center text-white"></h1>
-    </header>
-
-    <main>
-      <section class="section-padding" id="aboutMe">
-        <div class="container">
-          <h2 class="section-title text-center mb-5">ABOUT ME</h2>
-          <div class="row align-items-center justify-content-center">
-            <div class="col-12 col-md-5 text-center mb-4 mb-md-0">
-              <img
-                id="jitske"
-                src="./Resources/jitske.jpg"
-                alt="Portrait of Jitske Lenaerts"
-                class="img-fluid profile-img"
-              />
-            </div>
-            <div class="col-12 col-md-7 text-center text-md-start">
-              <p class="lead">
-                I'm Jitske, <span id="age" class="fw-bold text-accent"></span>,
-                a full stack developer with a professional bachelor's degree in
-                Applied Computer Science from PXL. I'm ambitious, I hold myself
-                to a high standard, and I'm just as comfortable working solo as
-                I am in a team.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section-padding" id="myStory">
-        <div class="container">
-          <h2 class="section-title text-center mb-5">MY STORY</h2>
-          <div class="row align-items-center justify-content-center">
-            <div class="col-12 col-md-7 text-center text-md-center order-md-2">
-              <p class="lead">
-                After high school I didn't know which direction to take, until a
-                piece of code caught my curiosity. That moment turned into a
-                passion for computer science and led me to an associate's degree
-                and then a bachelor's. Looking back, I'm proud of that turning
-                point and grateful I followed it.
-              </p>
-              <p class="lead">
-                What drives me is turning ideas into websites and applications
-                that are easy to use and genuinely useful for the people who
-                rely on them.
-              </p>
-            </div>
-            <div class="col-12 col-md-5 text-center order-md-1 mb-4 mb-md-0">
-              <i class="bi bi-book display-1 text-accent"></i>
-              <p class="text-muted mt-2">A journey of discovery</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section-padding career-timeline-section" id="career">
-        <div class="container">
-          <h2 class="section-title text-center mb-5">MY CAREER JOURNEY</h2>
-          <div class="timeline">
-            <div class="timeline-item timeline-item-left">
-              <div class="timeline-dot"></div>
-              <div class="timeline-content career-card card">
-                <div
-                  class="card-header d-flex justify-content-center align-items-center"
-                >
-                  <img
-                    src="./Resources/site-logo.png"
-                    alt="Alpine Digital logo"
-                    class="career-logo bg-white p-2 rounded"
-                  />
-                </div>
-                <div class="card-body">
-                  <h5 class="career-title fw-bold">
-                    Full Stack developer at Alpine Digital
-                  </h5>
-                  <p class="career-dates text-muted">02/2026 - Present</p>
-                  <hr class="my-3 border-accent" />
-                  <p class="career-description">
-                    At Alpine Digital I work on client websites in Craft CMS and
-                    Craft Commerce as well as custom software projects built
-                    with Angular and Laravel. No two days are the same: setting
-                    up a CMS with its fields and structures, writing content,
-                    building features in Laravel and Angular or preparing
-                    security reports for clients. I enjoy being the team's
-                    jack-of-all-trades and picking up whatever needs to be done.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            <div class="timeline-item timeline-item-right">
-              <div class="timeline-dot"></div>
-              <div class="timeline-content career-card card">
-                <div
-                  class="card-header d-flex justify-content-center align-items-center"
-                >
-                  <img
-                    src="./Resources/site-logo.png"
-                    alt="Alpine Digital logo"
-                    class="career-logo bg-white p-2 rounded"
-                  />
-                </div>
-                <div class="card-body">
-                  <h5 class="career-title fw-bold">
-                    Full Stack developer intern
-                  </h5>
-                  <p class="career-dates text-muted">09/2025 - 01/2026</p>
-                  <hr class="my-3 border-accent" />
-                  <p class="career-description">
-                    During my internship I developed a Progressive Web App (PWA)
-                    within Alpine's Laravel and Angular codebase and integrated
-                    push notifications with OneSignal and Firebase Cloud
-                    Messaging (FCM). It gave me hands-on experience with full
-                    stack development and modern web workflows
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            <div class="timeline-item timeline-item-left">
-              <div class="timeline-dot"></div>
-              <div class="timeline-content career-card card">
-                <div
-                  class="card-header d-flex justify-content-center align-items-center"
-                >
-                  <img
-                    src="./Resources/beego.png"
-                    alt="Beego Logo"
-                    class="career-logo"
-                  />
-                </div>
-                <div class="card-body">
-                  <h5 class="career-title fw-bold">On-site digital support</h5>
-                  <p class="career-dates text-muted">02/2025 - 09/2025</p>
-                  <hr class="my-3 border-accent" />
-                  <p class="career-description">
-                    I provided on-site digital support at locations such as ING,
-                    a city hall, public libraries and private homes. I diagnosed
-                    and fixed hardware and software problems, handled support
-                    tickets and kept customers satisfied through clear
-                    communication and quick solutions.
-                  </p>
-                  <img
-                    src="./Resources/beego.gif"
-                    alt="Beego GIF"
-                    class="career-gif mt-3"
-                  />
-                </div>
-              </div>
-            </div>
-
-            <div class="timeline-item timeline-item-right">
-              <div class="timeline-dot"></div>
-              <div class="timeline-content career-card card">
-                <div
-                  class="card-header d-flex justify-content-center align-items-center"
-                >
-                  <img
-                    src="./Resources/bpost.png"
-                    alt="Bpost Logo"
-                    class="career-logo bg-white p-2 rounded"
-                  />
-                </div>
-                <div class="card-body">
-                  <h5 class="career-title fw-bold">Package Delivery Driver</h5>
-                  <p class="career-dates text-muted">08/2024 - 09/2025</p>
-                  <hr class="my-3 border-accent" />
-                  <p class="career-description">
-                    I delivered packages on fixed routes, on time and
-                    efficiently, with friendly service at every stop. Working
-                    independently against tight daily deadlines taught me to
-                    plan ahead, stay calm under pressure and take ownership of
-                    the result. I bring that same reliability to my development
-                    work.
-                  </p>
-                  <img
-                    src="./Resources/Bpost.gif"
-                    alt="Bpost GIF"
-                    class="career-gif mt-3"
-                  />
-                </div>
-              </div>
-            </div>
-
-            <div class="timeline-item timeline-item-left">
-              <div class="timeline-dot"></div>
-              <div class="timeline-content career-card card">
-                <div
-                  class="card-header d-flex justify-content-center align-items-center"
-                >
-                  <img
-                    src="./Resources/bioracer.png"
-                    alt="Bioracer Logo"
-                    class="career-logo"
-                  />
-                </div>
-                <div class="card-body">
-                  <h5 class="career-title fw-bold">
-                    Full Stack developer intern
-                  </h5>
-                  <p class="career-dates text-muted">11/2022 - 06/2023</p>
-                  <hr class="my-3 border-accent" />
-                  <p class="career-description">
-                    Gained hands-on experience in front-end and back-end
-                    development using HTML, CSS, JavaScript, and PHP (Composer),
-                    expanding the website to support Bioracer designers through
-                    the development of multiple tables and user interfaces,
-                    while also assisting with responsive UI implementation and
-                    codebase debugging.
-                  </p>
-                  <img
-                    src="./Resources/bioracer.gif"
-                    alt="Bioracer GIF"
-                    class="career-gif mt-3"
-                  />
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section-padding" id="skills">
-        <div class="container">
-          <h2 class="section-title text-center mb-5">SKILLS & EXPERTISE</h2>
-
-          <!-- Core Programming Languages (Rendered by JS) -->
-          <div class="row mb-5">
-            <div class="col-12">
-              <h4 class="skill-category-title text-center mb-4">
-                Programming Languages
-              </h4>
-              <div class="skills-category-grid" id="skills-programming"></div>
-            </div>
-          </div>
-
-          <!-- Frameworks & Technologies (Rendered by JS) -->
-          <div class="row mb-5">
-            <div class="col-12">
-              <h4 class="skill-category-title text-center mb-4">
-                Frameworks & Tools
-              </h4>
-              <div class="skills-category-grid" id="skills-frameworks"></div>
-            </div>
-          </div>
-
-          <!-- Database & Systems (Rendered by JS) -->
-          <div class="row mb-5">
-            <div class="col-12">
-              <h4 class="skill-category-title text-center mb-4">
-                Database & Systems
-              </h4>
-              <div class="skills-category-grid" id="skills-database"></div>
-            </div>
-          </div>
-
-          <!-- CMS (Rendered by JS) -->
-          <div class="row">
-            <div class="col-12">
-              <h4 class="skill-category-title text-center mb-4">
-                Content Management Systems
-              </h4>
-              <div class="skills-category-grid" id="skills-cms"></div>
-            </div>
-          </div>
-        </div>
-      </section>
-    </main>
-    <section class="section-padding bg-light" id="contact">
-      <div class="container">
-        <h2 class="section-title text-center mb-4">CONTACT ME</h2>
-        <div class="row justify-content-center">
-          <div class="col-12 col-md-8 text-center">
-            <p class="lead mb-4">
-              Want to get in touch or learn more about my work? You can find me
-              here: Feel free to send me a message on either platform.
-            </p>
-            <div class="contact-buttons">
-              <a
-                href="https://github.com/JitskeLenaerts"
-                target="_blank"
-                rel="noopener"
-                class="btn btn-dark btn-lg px-4 rounded-pill contact-btn"
-              >
-                <i class="fab fa-github fa-lg me-2"></i> GitHub
-              </a>
-              <a
-                href="https://www.linkedin.com/in/jitske-lenaerts-613096222/"
-                target="_blank"
-                rel="noopener"
-                class="btn btn-primary btn-lg px-4 rounded-pill contact-btn"
-              >
-                <i class="fab fa-linkedin fa-lg me-2"></i> LinkedIn
-              </a>
-            </div>
-            <p class="text-muted">
-              Or feel free to send me a message via these platforms!
+          <div class="col-12 col-md-7 text-center text-md-start">
+            <p class="lead">
+              I'm Jitske, <span id="age" class="fw-bold text-accent"></span>,
+              a full stack developer with a professional bachelor's degree in
+              Applied Computer Science from PXL. I'm ambitious, I hold myself
+              to a high standard, and I'm just as comfortable working solo as
+              I am in a team.
             </p>
           </div>
         </div>
       </div>
     </section>
 
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
-      crossorigin="anonymous"
-    ></script>
-    <script src="./index.js"></script>
-  </body>
+    <section class="section-padding" id="myStory">
+      <div class="container">
+        <h2 class="section-title text-center mb-5">MY STORY</h2>
+        <div class="row align-items-center justify-content-center">
+          <div class="col-12 col-md-7 text-center text-md-center order-md-2">
+            <p class="lead">
+              After high school I didn't know which direction to take, until a
+              piece of code caught my curiosity. That moment turned into a
+              passion for computer science and led me to an associate's degree
+              and then a bachelor's. Looking back, I'm proud of that turning
+              point and grateful I followed it.
+            </p>
+            <p class="lead">
+              What drives me is turning ideas into websites and applications
+              that are easy to use and genuinely useful for the people who
+              rely on them.
+            </p>
+          </div>
+          <div class="col-12 col-md-5 text-center order-md-1 mb-4 mb-md-0">
+            <i class="bi bi-book display-1 text-accent"></i>
+            <p class="text-muted mt-2">A journey of discovery</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding career-timeline-section" id="career">
+      <div class="container">
+        <h2 class="section-title text-center mb-5">MY CAREER JOURNEY</h2>
+        <div class="timeline">
+          <div class="timeline-item timeline-item-left">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content career-card card">
+              <div class="card-header d-flex justify-content-center align-items-center">
+                <img src="./Resources/site-logo.png" alt="Alpine Digital logo"
+                  class="career-logo bg-white p-2 rounded" />
+              </div>
+              <div class="card-body">
+                <h5 class="career-title fw-bold">
+                  Full Stack developer at Alpine Digital
+                </h5>
+                <p class="career-dates text-muted">02/2026 - 11/2026</p>
+                <hr class="my-3 border-accent" />
+                <p class="career-description">
+                  At Alpine Digital I work on client websites in Craft CMS and
+                  Craft Commerce as well as custom software projects built
+                  with Angular and Laravel. No two days are the same: setting
+                  up a CMS with its fields and structures, writing content,
+                  building features in Laravel and Angular or preparing
+                  security reports for clients. I enjoy being the team's
+                  jack-of-all-trades and picking up whatever needs to be done.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item timeline-item-right">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content career-card card">
+              <div class="card-header d-flex justify-content-center align-items-center">
+                <img src="./Resources/site-logo.png" alt="Alpine Digital logo"
+                  class="career-logo bg-white p-2 rounded" />
+              </div>
+              <div class="card-body">
+                <h5 class="career-title fw-bold">
+                  Full Stack developer intern
+                </h5>
+                <p class="career-dates text-muted">09/2025 - 01/2026</p>
+                <hr class="my-3 border-accent" />
+                <p class="career-description">
+                  During my internship I developed a Progressive Web App (PWA)
+                  within Alpine's Laravel and Angular codebase and integrated
+                  push notifications with OneSignal and Firebase Cloud
+                  Messaging (FCM). It gave me hands-on experience with full
+                  stack development and modern web workflows
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item timeline-item-left">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content career-card card">
+              <div class="card-header d-flex justify-content-center align-items-center">
+                <img src="./Resources/beego.png" alt="Beego Logo" class="career-logo" />
+              </div>
+              <div class="card-body">
+                <h5 class="career-title fw-bold">On-site digital support</h5>
+                <p class="career-dates text-muted">02/2025 - 09/2025</p>
+                <hr class="my-3 border-accent" />
+                <p class="career-description">
+                  I provided on-site digital support at locations such as ING,
+                  a city hall, public libraries and private homes. I diagnosed
+                  and fixed hardware and software problems, handled support
+                  tickets and kept customers satisfied through clear
+                  communication and quick solutions.
+                </p>
+                <img src="./Resources/beego.gif" alt="Beego GIF" class="career-gif mt-3" />
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item timeline-item-right">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content career-card card">
+              <div class="card-header d-flex justify-content-center align-items-center">
+                <img src="./Resources/bpost.png" alt="Bpost Logo" class="career-logo bg-white p-2 rounded" />
+              </div>
+              <div class="card-body">
+                <h5 class="career-title fw-bold">Package Delivery Driver</h5>
+                <p class="career-dates text-muted">08/2024 - 09/2025</p>
+                <hr class="my-3 border-accent" />
+                <p class="career-description">
+                  I delivered packages on fixed routes, on time and
+                  efficiently, with friendly service at every stop. Working
+                  independently against tight daily deadlines taught me to
+                  plan ahead, stay calm under pressure and take ownership of
+                  the result. I bring that same reliability to my development
+                  work.
+                </p>
+                <img src="./Resources/Bpost.gif" alt="Bpost GIF" class="career-gif mt-3" />
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item timeline-item-left">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content career-card card">
+              <div class="card-header d-flex justify-content-center align-items-center">
+                <img src="./Resources/bioracer.png" alt="Bioracer Logo" class="career-logo" />
+              </div>
+              <div class="card-body">
+                <h5 class="career-title fw-bold">
+                  Full Stack developer intern
+                </h5>
+                <p class="career-dates text-muted">11/2022 - 06/2023</p>
+                <hr class="my-3 border-accent" />
+                <p class="career-description">
+                  Gained hands-on experience in front-end and back-end
+                  development using HTML, CSS, JavaScript, and PHP (Composer),
+                  expanding the website to support Bioracer designers through
+                  the development of multiple tables and user interfaces,
+                  while also assisting with responsive UI implementation and
+                  codebase debugging.
+                </p>
+                <img src="./Resources/bioracer.gif" alt="Bioracer GIF" class="career-gif mt-3" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding" id="skills">
+      <div class="container">
+        <h2 class="section-title text-center mb-5">SKILLS & EXPERTISE</h2>
+
+        <!-- Core Programming Languages (Rendered by JS) -->
+        <div class="row mb-5">
+          <div class="col-12">
+            <h4 class="skill-category-title text-center mb-4">
+              Programming Languages
+            </h4>
+            <div class="skills-category-grid" id="skills-programming"></div>
+          </div>
+        </div>
+
+        <!-- Frameworks & Technologies (Rendered by JS) -->
+        <div class="row mb-5">
+          <div class="col-12">
+            <h4 class="skill-category-title text-center mb-4">
+              Frameworks & Tools
+            </h4>
+            <div class="skills-category-grid" id="skills-frameworks"></div>
+          </div>
+        </div>
+
+        <!-- Database & Systems (Rendered by JS) -->
+        <div class="row mb-5">
+          <div class="col-12">
+            <h4 class="skill-category-title text-center mb-4">
+              Database & Systems
+            </h4>
+            <div class="skills-category-grid" id="skills-database"></div>
+          </div>
+        </div>
+
+        <!-- CMS (Rendered by JS) -->
+        <div class="row">
+          <div class="col-12">
+            <h4 class="skill-category-title text-center mb-4">
+              Content Management Systems
+            </h4>
+            <div class="skills-category-grid" id="skills-cms"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <section class="section-padding bg-light" id="contact">
+    <div class="container">
+      <h2 class="section-title text-center mb-4">CONTACT ME</h2>
+      <div class="row justify-content-center">
+        <div class="col-12 col-md-8 text-center">
+          <p class="lead mb-4">
+            Want to get in touch or learn more about my work? You can find me
+            here: Feel free to send me a message on either platform.
+          </p>
+          <div class="contact-buttons">
+            <a href="https://github.com/JitskeLenaerts" target="_blank" rel="noopener"
+              class="btn btn-dark btn-lg px-4 rounded-pill contact-btn">
+              <i class="fab fa-github fa-lg me-2"></i> GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/jitske-lenaerts-613096222/" target="_blank" rel="noopener"
+              class="btn btn-primary btn-lg px-4 rounded-pill contact-btn">
+              <i class="fab fa-linkedin fa-lg me-2"></i> LinkedIn
+            </a>
+          </div>
+          <p class="text-muted">
+            Or feel free to send me a message via these platforms!
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+    crossorigin="anonymous"></script>
+  <script src="./index.js"></script>
+</body>
+
 </html>

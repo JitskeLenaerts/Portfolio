@@ -165,12 +165,6 @@ document.addEventListener("DOMContentLoaded", function () {
   const skillsData = {
     programming: [
       {
-        name: "JavaScript",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg",
-        level: "Proficient",
-        progress: 75,
-      },
-      {
         name: "HTML5",
         icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg",
         level: "Advanced",
@@ -183,8 +177,14 @@ document.addEventListener("DOMContentLoaded", function () {
         progress: 75,
       },
       {
-        name: "C#",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg",
+        name: "JavaScript",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg",
+        level: "Proficient",
+        progress: 75,
+      },
+      {
+        name: "Java",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg",
         level: "Intermediate",
         progress: 60,
       },
@@ -201,18 +201,48 @@ document.addEventListener("DOMContentLoaded", function () {
         progress: 50,
       },
       {
-        name: "Java",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg",
-        level: "Intermediate",
-        progress: 60,
+        name: "C#",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg",
+        level: "Basic",
+        progress: 25,
       },
     ],
     frameworks: [
       {
+        name: "Git",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg",
+        level: "Advanced",
+        progress: 90,
+      },
+      {
+        name: "Laravel",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg",
+        level: "Proficient",
+        progress: 75,
+      },
+      {
         name: "Bootstrap",
         icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg",
         level: "Proficient",
-        progress: 70,
+        progress: 75,
+      },
+      {
+        name: "Angular",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg",
+        level: "Proficient",
+        progress: 75,
+      },
+      {
+        name: "Tailwind CSS",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg",
+        level: "Proficient",
+        progress: 75,
+      },
+      {
+        name: ".NET",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dot-net/dot-net-original.svg",
+        level: "Intermediate",
+        progress: 45,
       },
       {
         name: "Vue.js",
@@ -220,49 +250,19 @@ document.addEventListener("DOMContentLoaded", function () {
         level: "Learning",
         progress: 35,
       },
-      {
-        name: "Angular",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg",
-        level: "Advanced",
-        progress: 70,
-      },
-      {
-        name: "Laravel",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg",
-        level: "Advanced",
-        progress: 50,
-      },
-      {
-        name: "Tailwind CSS",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg",
-        level: "Advanced",
-        progress: 50,
-      },
-      {
-        name: ".NET",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dot-net/dot-net-original.svg",
-        level: "Intermediate",
-        progress: 60,
-      },
-      {
-        name: "Git",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg",
-        level: "Intermediate",
-        progress: 60,
-      },
     ],
     database: [
-      {
-        name: "MySQL",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg",
-        level: "Intermediate",
-        progress: 55,
-      },
       {
         name: "Windows",
         icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg",
         level: "Advanced",
         progress: 85,
+      },
+      {
+        name: "MySQL",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg",
+        level: "Proficient",
+        progress: 65,
       },
       {
         name: "Linux",
@@ -282,6 +282,7 @@ document.addEventListener("DOMContentLoaded", function () {
   };
 
   function createSkillItem(skill) {
+    const width = Math.max(0, Math.min(100, Number(skill.progress) || 0));
     return `
       <div class="skill-item-professional">
         <div class="skill-icon-pro">
@@ -291,7 +292,7 @@ document.addEventListener("DOMContentLoaded", function () {
           <span class="skill-name-pro">${skill.name}</span>
           <div class="skill-level">
             <div class="skill-bar">
-              <div class="skill-progress skill-progress-${skill.progress}"></div>
+              <div class="skill-progress" style="width: ${width}%;"></div>
             </div>
             <span class="skill-percentage">${skill.level}</span>
           </div>
