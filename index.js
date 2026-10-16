@@ -89,12 +89,13 @@ document.addEventListener("DOMContentLoaded", function () {
   function initializeSmoothScroll() {
     document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
       anchor.addEventListener("click", function (e) {
-        // Only prevent default if it's an internal hash link
-        if (this.getAttribute("href").length > 1) {
+        const href = this.getAttribute("href");
+        // Only handle genuine in-page hash links. The href can change
+        // after binding (e.g. the email button becomes a mailto:), so
+        // re-check at click time instead of trusting the initial value.
+        if (href && href.startsWith("#") && href.length > 1) {
           e.preventDefault();
-          const targetElement = document.querySelector(
-            this.getAttribute("href"),
-          );
+          const targetElement = document.querySelector(href);
           if (targetElement) {
             targetElement.scrollIntoView({
               behavior: "smooth",
@@ -288,6 +289,20 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
+  // =======================================================
+  // EMAIL LINK (lightly obfuscated to deter scraping bots)
+  // =======================================================
+
+  // The address is set at runtime instead of being hard-coded in the
+  // HTML, so it isn't sitting in the page source for simple scraping bots.
+  function initializeEmailLink() {
+    const emailLink = document.getElementById("email-link");
+    if (!emailLink) return;
+
+    const address = "jitske.lenaerts@alpinedigital.be";
+    emailLink.setAttribute("href", "mailto:" + address);
+  }
+
   initializeSkillTooltipTimeout();
   initializeSidebarNavTooltipTimeout();
   initiateTypingEffect();
@@ -295,4 +310,5 @@ document.addEventListener("DOMContentLoaded", function () {
   initializeMobileNavigation();
   initializeSmoothScroll();
   initializeOpenToWorkEasterEgg();
+  initializeEmailLink();
 });
