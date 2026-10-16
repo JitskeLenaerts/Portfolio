@@ -185,7 +185,7 @@ document.addEventListener("DOMContentLoaded", function () {
       { name: "HTML5", icon: devicon("html5/html5-original"), progress: 85 },
       { name: "CSS3", icon: devicon("css3/css3-original"), progress: 75 },
       { name: "JavaScript", icon: devicon("javascript/javascript-original"), progress: 75 },
-      { name: "Java", icon: devicon("java/java-original"), progress: 60 },
+      { name: "Java", icon: devicon("java/java-original"), progress: 55 },
       { name: "Python", icon: devicon("python/python-original"), progress: 55 },
       { name: "PHP", icon: devicon("php/php-original"), progress: 50 },
       { name: "C#", icon: devicon("csharp/csharp-original"), progress: 25 },
