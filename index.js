@@ -299,7 +299,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const emailLink = document.getElementById("email-link");
     if (!emailLink) return;
 
-    const address = "jitske.lenaerts@alpinedigital.be";
+    const address = "jitske.lenaerts@gmail.com";
     emailLink.setAttribute("href", "mailto:" + address);
   }
 
